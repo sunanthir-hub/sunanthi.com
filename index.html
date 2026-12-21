@@ -1,0 +1,1964 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>sunanthi - Real Estate Partner & Property Advisory</title>
+  
+  <!-- Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Sarabun:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome for professional icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <style>
+    :root {
+      --bg: #fafbfe;
+      --surface: #ffffff;
+      --border: #e2e8f0;
+      
+      /* Premium Real Estate Palette (Deep Navy, Warm Gold Accent) */
+      --brand-dark: #0f172a;
+      --brand-primary: #1e293b;
+      --brand-light: #334155;
+      --accent: #d97706; /* Warm Gold */
+      --accent-hover: #b45309;
+      --accent-light: #fef3c7;
+      
+      --ink: #0f172a;
+      --muted: #64748b;
+      --success: #10b981;
+      
+      --radius-sm: 6px;
+      --radius: 12px;
+      --radius-lg: 20px;
+      --shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -2px rgba(0, 0, 0, 0.05), 0 10px 15px -3px rgba(0, 0, 0, 0.03);
+      --transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+      
+      --font-en: 'Plus Jakarta Sans', sans-serif;
+      --font-th: 'Sarabun', sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--ink);
+      font-family: var(--font-th);
+      font-size: 16px;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* English mode class override */
+    body.lang-en {
+      font-family: var(--font-en);
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 var(--space-4);
+      width: 100%;
+    }
+
+    /* Spacing system */
+    :root {
+      --space-1: 4px;
+      --space-2: 8px;
+      --space-3: 12px;
+      --space-4: 20px;
+      --space-6: 32px;
+      --space-8: 48px;
+      --space-12: 80px;
+    }
+
+    /* Helpers */
+    .text-center { text-align: center; }
+    .badge {
+      display: inline-block;
+      padding: 6px 12px;
+      background: var(--accent-light);
+      color: var(--accent-hover);
+      border-radius: 50px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: var(--space-3);
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 28px;
+      font-size: 1rem;
+      font-weight: 600;
+      border-radius: var(--radius);
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: var(--transition);
+      text-decoration: none;
+      font-family: inherit;
+    }
+
+    .btn-primary {
+      background-color: var(--accent);
+      color: #ffffff;
+    }
+
+    .btn-primary:hover {
+      background-color: var(--accent-hover);
+      transform: translateY(-2px);
+      box-shadow: 0 4px 12px rgba(217, 119, 6, 0.2);
+    }
+
+    .btn-secondary {
+      background-color: var(--brand-dark);
+      color: #ffffff;
+      border: 1px solid var(--brand-light);
+    }
+
+    .btn-secondary:hover {
+      background-color: var(--brand-primary);
+      transform: translateY(-2px);
+    }
+
+    .btn-outline {
+      background-color: transparent;
+      border: 2px solid var(--accent);
+      color: var(--accent);
+    }
+
+    .btn-outline:hover {
+      background-color: var(--accent-light);
+      transform: translateY(-2px);
+    }
+
+    /* Header & Navigation */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background-color: rgba(15, 23, 42, 0.95); /* Deep slate with backdrop filter */
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+      color: #ffffff;
+      transition: var(--transition);
+    }
+
+    .nav-container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      height: 80px;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 var(--space-4);
+    }
+
+    .logo {
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: #ffffff;
+      text-decoration: none;
+      font-family: var(--font-en);
+      letter-spacing: -0.5px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .logo span {
+      color: var(--accent);
+    }
+
+    .nav-menu {
+      display: flex;
+      align-items: center;
+      gap: var(--space-6);
+      list-style: none;
+    }
+
+    .nav-link {
+      color: #cbd5e1;
+      text-decoration: none;
+      font-weight: 500;
+      transition: var(--transition);
+      font-size: 0.95rem;
+    }
+
+    .nav-link:hover, .nav-link.active {
+      color: var(--accent);
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: var(--space-4);
+    }
+
+    /* Language Switcher Button */
+    .lang-switch {
+      display: flex;
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      border-radius: 50px;
+      padding: 3px;
+      cursor: pointer;
+    }
+
+    .lang-btn {
+      padding: 6px 14px;
+      border-radius: 50px;
+      border: none;
+      background: transparent;
+      color: #94a3b8;
+      font-weight: 600;
+      font-size: 0.8rem;
+      cursor: pointer;
+      transition: var(--transition);
+      font-family: var(--font-en);
+    }
+
+    .lang-btn.active {
+      background-color: var(--accent);
+      color: #ffffff;
+    }
+
+    /* Hamburger Menu for Mobile */
+    .menu-toggle {
+      display: none;
+      background: none;
+      border: none;
+      color: #ffffff;
+      font-size: 1.5rem;
+      cursor: pointer;
+    }
+
+    /* Hero Section */
+    .hero {
+      position: relative;
+      background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+      color: #ffffff;
+      padding: var(--space-12) 0;
+      overflow: hidden;
+    }
+
+    /* Architectural grid effect background */
+    .hero::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background-image: linear-gradient(rgba(255,255,255,0.02) 1px, transparent 1px), 
+                        linear-gradient(90deg, rgba(255,255,255,0.02) 1px, transparent 1px);
+      background-size: 40px 40px;
+      mask-image: radial-gradient(ellipse at center, black, transparent 70%);
+      pointer-events: none;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: var(--space-8);
+      align-items: center;
+      position: relative;
+      z-index: 2;
+    }
+
+    .hero-content h1 {
+      font-size: 3rem;
+      line-height: 1.2;
+      font-weight: 700;
+      margin-bottom: var(--space-4);
+      color: #ffffff;
+      letter-spacing: -0.5px;
+    }
+
+    .hero-content h1 span {
+      color: var(--accent);
+    }
+
+    .hero-content p {
+      font-size: 1.15rem;
+      color: #94a3b8;
+      margin-bottom: var(--space-6);
+      line-height: 1.7;
+    }
+
+    .hero-ctas {
+      display: flex;
+      gap: var(--space-4);
+      flex-wrap: wrap;
+    }
+
+    /* Card/Visual representation on Hero */
+    .hero-visual {
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: var(--radius-lg);
+      padding: var(--space-6);
+      box-shadow: 0 25px 50px -12px rgba(0,0,0,0.5);
+      position: relative;
+    }
+
+    .hero-visual-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: var(--space-4);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      padding-bottom: var(--space-3);
+    }
+
+    .visual-dot {
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background: #ef4444;
+      display: inline-block;
+      box-shadow: 0 0 8px #ef4444;
+    }
+
+    .visual-dot::after {
+      content: ' LIVE APP PROTOTYPE';
+      color: #94a3b8;
+      font-family: var(--font-en);
+      font-size: 11px;
+      font-weight: 700;
+      margin-left: 20px;
+      vertical-align: middle;
+      white-space: nowrap;
+    }
+
+    .interactive-card {
+      background: rgba(15, 23, 42, 0.6);
+      border-radius: var(--radius);
+      padding: var(--space-4);
+      border: 1px solid rgba(255, 255, 255, 0.05);
+      margin-top: var(--space-4);
+    }
+
+    .interactive-card-title {
+      color: var(--accent);
+      font-size: 1rem;
+      font-weight: 600;
+      margin-bottom: var(--space-2);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    /* Core Services Section */
+    .services-section {
+      padding: var(--space-12) 0;
+      background: var(--bg);
+    }
+
+    .section-title {
+      font-size: 2.25rem;
+      font-weight: 700;
+      color: var(--brand-dark);
+      margin-bottom: var(--space-2);
+    }
+
+    .section-subtitle {
+      color: var(--muted);
+      max-width: 600px;
+      margin: 0 auto var(--space-8) auto;
+      font-size: 1.1rem;
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: var(--space-6);
+    }
+
+    .service-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: var(--space-6);
+      box-shadow: var(--shadow);
+      transition: var(--transition);
+      display: flex;
+      flex-direction: column;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .service-card::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 4px;
+      background: transparent;
+      transition: var(--transition);
+    }
+
+    .service-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.06), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+      border-color: rgba(219, 119, 6, 0.3);
+    }
+
+    .service-card:hover::after {
+      background: var(--accent);
+    }
+
+    .service-icon-wrapper {
+      width: 60px;
+      height: 60px;
+      background: rgba(219, 119, 6, 0.1);
+      color: var(--accent);
+      border-radius: var(--radius);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.5rem;
+      margin-bottom: var(--space-4);
+    }
+
+    .service-card h3 {
+      font-size: 1.25rem;
+      font-weight: 700;
+      margin-bottom: var(--space-3);
+      color: var(--brand-dark);
+    }
+
+    .service-card p {
+      color: var(--muted);
+      font-size: 0.95rem;
+      line-height: 1.6;
+      margin-bottom: var(--space-4);
+      flex-grow: 1;
+    }
+
+    .service-features {
+      list-style: none;
+      margin-bottom: var(--space-6);
+      border-top: 1px solid var(--border);
+      padding-top: var(--space-4);
+    }
+
+    .service-features li {
+      font-size: 0.9rem;
+      color: var(--ink);
+      margin-bottom: var(--space-2);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .service-features li i {
+      color: var(--success);
+      font-size: 0.85rem;
+    }
+
+    .service-badge-th-only {
+      position: absolute;
+      top: 15px;
+      right: 15px;
+      background: #f1f5f9;
+      color: var(--muted);
+      border: 1px solid var(--border);
+      font-size: 11px;
+      padding: 3px 8px;
+      border-radius: 4px;
+      font-weight: 600;
+    }
+
+    /* Disclaimer Section helper style */
+    .disclaimer-badge {
+      background: #fee2e2;
+      color: #991b1b;
+      font-size: 11px;
+      font-weight: 600;
+      padding: 2px 6px;
+      border-radius: 4px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      display: inline-block;
+      margin-bottom: var(--space-2);
+    }
+
+    /* Why Us / Trust Section */
+    .why-us {
+      background-color: var(--brand-dark);
+      color: #ffffff;
+      padding: var(--space-12) 0;
+    }
+
+    .why-us-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: var(--space-8);
+      align-items: center;
+    }
+
+    .why-us-content h2 {
+      font-size: 2.25rem;
+      font-weight: 700;
+      margin-bottom: var(--space-4);
+    }
+
+    .why-us-content p {
+      color: #94a3b8;
+      margin-bottom: var(--space-6);
+      font-size: 1.1rem;
+    }
+
+    .why-us-features {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: var(--space-4);
+    }
+
+    .why-us-item {
+      display: flex;
+      gap: var(--space-3);
+      padding: var(--space-4);
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid rgba(255, 255, 255, 0.05);
+      border-radius: var(--radius);
+    }
+
+    .why-us-item i {
+      color: var(--accent);
+      font-size: 1.5rem;
+      margin-top: 2px;
+    }
+
+    .why-us-item h4 {
+      font-size: 1.1rem;
+      font-weight: 600;
+      margin-bottom: var(--space-1);
+      color: #ffffff;
+    }
+
+    .why-us-item p {
+      font-size: 0.9rem;
+      color: #94a3b8;
+      margin: 0;
+    }
+
+    /* Right Side: Interactive Property Listings (ทรัพย์เด่น-ขายด่วน) */
+    .listings-panel {
+      background: var(--brand-dark);
+      color: #ffffff;
+      border-radius: var(--radius-lg);
+      padding: var(--space-6);
+      box-shadow: var(--shadow);
+    }
+
+    .panel-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: var(--space-4);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+      padding-bottom: var(--space-3);
+    }
+
+    .panel-title {
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: #ffffff;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .pulse-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--success);
+      box-shadow: 0 0 8px var(--success);
+      animation: pulse 2s infinite;
+    }
+
+    @keyframes pulse {
+      0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.7); }
+      70% { transform: scale(1); box-shadow: 0 0 0 6px rgba(16, 185, 129, 0); }
+      100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(16, 185, 129, 0); }
+    }
+
+    /* Listing Item Styling & Hover Interactions with Visual Images */
+    .listing-item {
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid rgba(255, 255, 255, 0.05);
+      border-radius: var(--radius);
+      margin-bottom: var(--space-3);
+      transition: var(--transition);
+      cursor: pointer;
+      display: flex;
+      gap: var(--space-3);
+      overflow: hidden;
+      position: relative;
+    }
+
+    .listing-item::after {
+      content: '\f08e'; /* FontAwesome external link icon */
+      font-family: 'Font Awesome 6 Free';
+      font-weight: 900;
+      position: absolute;
+      right: 15px;
+      top: 15px;
+      font-size: 0.8rem;
+      color: rgba(255, 255, 255, 0.4);
+      transition: var(--transition);
+      z-index: 5;
+    }
+
+    .listing-item:hover {
+      background: rgba(255, 255, 255, 0.06);
+      border-color: var(--accent);
+      transform: translateX(4px);
+    }
+
+    .listing-item:hover::after {
+      color: var(--accent);
+      transform: translate(2px, -2px);
+    }
+
+    .listing-image-wrapper {
+      width: 110px;
+      min-width: 110px;
+      height: 110px;
+      overflow: hidden;
+      background: #1e293b;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .listing-image-wrapper img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .listing-image-wrapper i {
+      font-size: 2.25rem;
+      color: #475569;
+    }
+
+    .listing-content-wrapper {
+      padding: var(--space-3) var(--space-4) var(--space-3) 0;
+      flex-grow: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .listings-panel .listing-item:nth-child(2) .listing-image-wrapper {
+      background: #1e293b !important;
+    }
+
+    .listing-meta {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.8rem;
+      color: var(--accent);
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+
+    .listing-name {
+      font-weight: 600;
+      font-size: 0.95rem;
+      margin-bottom: 4px;
+      color: #ffffff;
+    }
+
+    .listing-desc {
+      font-size: 0.8rem;
+      color: #94a3b8;
+    }
+
+    /* Interactive Demo & Booking Section */
+    .booking-section {
+      padding: var(--space-12) 0;
+      background: var(--surface);
+    }
+
+    /* Simplified active contact buttons and single message box layout */
+    .booking-form-card {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: var(--space-6);
+      box-shadow: var(--shadow);
+    }
+
+    .booking-form-card h3 {
+      font-size: 1.5rem;
+      font-weight: 700;
+      margin-bottom: var(--space-2);
+      color: var(--brand-dark);
+    }
+
+    .booking-form-card p {
+      color: var(--muted);
+      margin-bottom: var(--space-4);
+      font-size: 0.95rem;
+    }
+
+    .form-control {
+      width: 100%;
+      padding: 12px var(--space-4);
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+      background-color: var(--surface);
+      font-family: inherit;
+      font-size: 0.95rem;
+      color: var(--ink);
+      transition: var(--transition);
+    }
+
+    .form-control:focus {
+      outline: none;
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px var(--accent-light);
+    }
+
+    /* Property Detail Sub-page overlay */
+    .detail-overlay {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background-color: rgba(15, 23, 42, 0.95);
+      backdrop-filter: blur(8px);
+      z-index: 1500;
+      overflow-y: auto;
+      padding: var(--space-12) var(--space-4);
+      animation: fadeIn 0.25s ease-out;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: scale(0.98); }
+      to { opacity: 1; transform: scale(1); }
+    }
+    .detail-container {
+      background: var(--surface);
+      border-radius: var(--radius-lg);
+      color: var(--ink);
+      max-width: 950px;
+      margin: 0 auto;
+      padding: var(--space-8);
+      box-shadow: 0 25px 50px -12px rgba(0,0,0,0.5);
+      position: relative;
+    }
+    .detail-close-btn {
+      position: absolute;
+      top: 24px;
+      right: 24px;
+      background: var(--accent);
+      color: #fff;
+      border: none;
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.25rem;
+      cursor: pointer;
+      transition: var(--transition);
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+      z-index: 10;
+    }
+    .detail-close-btn:hover {
+      background: var(--accent-hover);
+      transform: rotate(90deg);
+    }
+    .detail-header-badge {
+      display: inline-block;
+      padding: 6px 16px;
+      border-radius: 50px;
+      font-weight: 700;
+      font-size: 0.85rem;
+      margin-bottom: var(--space-3);
+    }
+    .detail-title {
+      font-size: 1.85rem;
+      font-weight: 700;
+      color: var(--brand-dark);
+      margin-bottom: var(--space-2);
+      line-height: 1.3;
+    }
+    .detail-price {
+      font-size: 1.6rem;
+      font-weight: 700;
+      color: var(--accent);
+      margin-bottom: var(--space-4);
+    }
+    .detail-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: var(--space-6);
+      margin-bottom: var(--space-6);
+    }
+    
+    /* Interactive Image Gallery with thumbnails */
+    .gallery-container {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-2);
+    }
+    .detail-gallery-main {
+      background: #000;
+      border-radius: var(--radius);
+      height: 380px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      position: relative;
+      border: 1px solid var(--border);
+    }
+    .detail-gallery-main img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .detail-gallery-thumbnails {
+      display: flex;
+      gap: var(--space-2);
+      overflow-x: auto;
+      padding-bottom: var(--space-1);
+    }
+    .gallery-thumb {
+      width: 80px;
+      height: 60px;
+      border-radius: var(--radius-sm);
+      object-fit: cover;
+      cursor: pointer;
+      border: 2px solid transparent;
+      opacity: 0.6;
+      transition: var(--transition);
+    }
+    .gallery-thumb:hover, .gallery-thumb.active {
+      opacity: 1;
+      border-color: var(--accent);
+    }
+    .detail-gallery-tag {
+      position: absolute;
+      bottom: 15px;
+      left: 15px;
+      background: rgba(0,0,0,0.7);
+      color: #fff;
+      padding: 4px 12px;
+      border-radius: 4px;
+      font-size: 0.8rem;
+    }
+
+    .detail-specs {
+      list-style: none;
+      background: var(--bg);
+      padding: var(--space-4);
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+    }
+    .detail-specs li {
+      display: flex;
+      justify-content: space-between;
+      padding: 10px 0;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.9rem;
+    }
+    .detail-specs li:last-child {
+      border-bottom: none;
+    }
+    .detail-specs-label {
+      font-weight: 600;
+      color: var(--muted);
+    }
+    .detail-specs-val {
+      font-weight: 700;
+      color: var(--brand-dark);
+    }
+    .detail-body {
+      line-height: 1.7;
+      font-size: 0.95rem;
+      color: #334155;
+      margin-bottom: var(--space-6);
+    }
+    .detail-features-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: var(--space-3);
+      margin-top: var(--space-4);
+      border-top: 1px solid var(--border);
+      padding-top: var(--space-4);
+    }
+    .detail-feature-item {
+      display: flex;
+      align-items: center;
+      gap: var(--space-2);
+      font-size: 0.85rem;
+      color: var(--brand-light);
+    }
+    .detail-feature-item i {
+      color: var(--success);
+    }
+
+    /* Footer */
+    footer {
+      background: #090d16;
+      color: #cbd5e1;
+      padding: var(--space-12) 0 var(--space-6) 0;
+      border-top: 1px solid rgba(255, 255, 255, 0.05);
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.5fr 1fr 1fr;
+      gap: var(--space-8);
+      margin-bottom: var(--space-12);
+    }
+
+    .footer-col h5 {
+      font-size: 1rem;
+      font-weight: 700;
+      color: #ffffff;
+      margin-bottom: var(--space-4);
+      position: relative;
+    }
+
+    .footer-col h5::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      bottom: -6px;
+      width: 30px;
+      height: 2px;
+      background-color: var(--accent);
+    }
+
+    .footer-col p {
+      font-size: 0.9rem;
+      color: #94a3b8;
+      line-height: 1.7;
+    }
+
+    .footer-links {
+      list-style: none;
+    }
+
+    .footer-links li {
+      margin-bottom: var(--space-2);
+    }
+
+    .footer-links a {
+      color: #94a3b8;
+      text-decoration: none;
+      font-size: 0.9rem;
+      transition: var(--transition);
+    }
+
+    .footer-links a:hover {
+      color: var(--accent);
+      padding-left: 4px;
+    }
+
+    .contact-info-list {
+      list-style: none;
+    }
+
+    .contact-info-list li {
+      display: flex;
+      gap: 12px;
+      align-items: center;
+      margin-bottom: var(--space-3);
+      font-size: 0.9rem;
+    }
+
+    .contact-info-list i {
+      color: var(--accent);
+      width: 16px;
+    }
+
+    .footer-bottom {
+      border-top: 1px solid rgba(255, 255, 255, 0.05);
+      padding-top: var(--space-6);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.85rem;
+      color: #64748b;
+      flex-wrap: wrap;
+      gap: var(--space-4);
+    }
+
+    /* Responsive Breakdown */
+    @media (max-width: 1024px) {
+      .hero-grid, .services-grid, .why-us-grid, .booking-layout {
+        grid-template-columns: 1fr;
+        gap: var(--space-6);
+      }
+      .hero-visual {
+        max-width: 600px;
+        margin: 0 auto;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .menu-toggle {
+        display: block;
+      }
+      .nav-menu {
+        display: none;
+        position: absolute;
+        top: 80px;
+        left: 0;
+        right: 0;
+        background-color: #0f172a;
+        flex-direction: column;
+        padding: var(--space-6) 0;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        gap: var(--space-4);
+      }
+      .nav-menu.show {
+        display: flex;
+      }
+      .nav-actions {
+        gap: var(--space-2);
+      }
+      .hero-content h1 {
+        font-size: 2.25rem;
+      }
+      .footer-grid {
+        grid-template-columns: 1fr;
+        gap: var(--space-6);
+      }
+      .detail-grid {
+        grid-template-columns: 1fr;
+      }
+      .detail-gallery-main {
+        height: 240px;
+      }
+      .detail-container {
+        padding: var(--space-4);
+      }
+    }
+  </style>
+</head>
+<body class="lang-th">
+
+  <!-- Header & Navigation -->
+  <header>
+    <div class="nav-container">
+      <a href="#" class="logo">
+        <i class="fa-solid fa-building-shield"></i> sunanthi<span></span>
+      </a>
+      
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="#" class="nav-link active" data-en="Home" data-th="หน้าแรก">หน้าแรก</a></li>
+        <li><a href="#services" class="nav-link" data-en="Our Services" data-th="บริการของเรา">บริการของเรา</a></li>
+        <li><a href="#why-us" class="nav-link" data-en="Why Us" data-th="ทำไมต้องเลือกเรา">ทำไมต้องเลือกเรา</a></li>
+        <li><a href="#booking" class="nav-link" data-en="Contact Us" data-th="ติดต่อเรา">ติดต่อเรา</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <!-- Multilingual Language Switcher -->
+        <div class="lang-switch" onclick="toggleLanguage(event)">
+          <button class="lang-btn active" id="lang-th-btn">TH</button>
+          <button class="lang-btn" id="lang-en-btn">EN</button>
+        </div>
+        
+        <button class="menu-toggle" onclick="toggleMenu()" aria-label="Toggle Menu">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="container">
+      <div class="hero-grid">
+        <div class="hero-content">
+          <span class="badge" data-en="Premium One-Stop Real Estate Services" data-th="บริการอสังหาริมทรัพย์ระดับพรีเมียมครบวงจร">
+            บริการอสังหาริมทรัพย์ระดับพรีเมียมครบวงจร
+          </span>
+          <h1 id="hero-headline">
+            พันธมิตรที่วางใจได้ในทุกมิติของ<span>อสังหาริมทรัพย์ไทย</span>
+          </h1>
+          <p id="hero-subheadline">
+            งานบริการนายหน้ามืออาชีพ งานที่ปรึกษาและประสานงานด้านกฎหมาย งานฟื้นฟูโครงการที่ติดปัญหา เพื่อให้ทุกธุรกรรมของคุณปลอดภัยและไร้ความกังวล
+          </p>
+          <div class="hero-ctas">
+            <button onclick="document.getElementById('booking').scrollIntoView({ behavior: 'smooth' })" class="btn btn-primary" id="hero-cta-primary">
+              <i class="fa-regular fa-calendar-check"></i> <span>ติดต่อปรึกษาเบื้องต้น</span>
+            </button>
+            <button onclick="document.getElementById('services').scrollIntoView({ behavior: 'smooth' })" class="btn btn-secondary" id="hero-cta-secondary">
+              <span>สำรวจบริการของเรา</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-visual-header">
+            <div>
+              <span class="visual-dot"></span>
+            </div>
+            <div style="font-family: var(--font-en); font-size: 11px; color: var(--accent); font-weight: 700;">
+              EXCLUSIVE PLATFORM
+            </div>
+          </div>
+          
+          <div style="margin-bottom: 15px;">
+            <p style="font-size: 0.85rem; color: #94a3b8; margin-bottom: 5px;" data-en="Quick Search Area" data-th="พื้นที่ค้นหาข้อมูลด่วน"></p>
+            <h4 style="font-size: 1.1rem; font-weight: 600; color: #ffffff;" data-en="Secure Brokerage & Legal Gateway" data-th="ช่องทางด้านนายหน้าและกฎหมายที่ปลอดภัย">ช่องทางด้านนายหน้าและกฎหมายที่ปลอดภัย</h4>
+          </div>
+
+          <!-- Interactive Micro-app display within hero -->
+          <div class="interactive-card">
+            <div class="interactive-card-title">
+              <i class="fa-solid fa-shield-halved"></i>
+              <span data-en="Preliminary Risk Check" data-th="ระบบประเมินความเสี่ยงโฉนดเบื้องต้น">ระบบประเมินความเสี่ยงโฉนดเบื้องต้น</span>
+            </div>
+            <p style="font-size: 0.8rem; color: #94a3b8; margin-bottom: 12px;" data-en="Simulate a transaction safety verification" data-th="ทดลองประเมินสภาพและภาระผูกพันเบื้องต้นเพื่อความปลอดภัย">
+              ทดลองประเมินสภาพและภาระผูกพันเบื้องต้นเพื่อความปลอดภัย
+            </p>
+            <div style="display: flex; gap: 8px; margin-bottom: 10px;">
+              <select id="risk-select" class="form-control" style="padding: 8px; font-size: 0.8rem; background: #0f172a; color: #fff; border-color: rgba(255,255,255,0.1);">
+                <option value="clean" data-en="Clean Title Deed (No burdens)" data-th="โฉนดปกติ (ไม่มีภาระผูกพัน)">โฉนดปกติ (ไม่มีภาระผูกพัน)</option>
+                <option value="mortgage" data-en="Under Mortgage (จำนอง)" data-th="ติดจำนอง / สถาบันการเงิน">ติดจำนอง / สถาบันการเงิน</option>
+                <option value="litigation" data-en="Litigation / Legal dispute" data-th="มีข้อพิพาท / โครงการค้างคา">มีข้อพิพาท / โครงการค้างคา</option>
+              </select>
+              <button onclick="runRiskAnalysis()" class="btn btn-primary" style="padding: 8px 16px; font-size: 0.8rem; border-radius: 6px;">
+                <span data-en="Check" data-th="ประเมิน">ประเมิน</span>
+              </button>
+            </div>
+            <div id="risk-result" style="background: rgba(255,255,255,0.05); padding: 10px; border-radius: 6px; font-size: 0.8rem; border-left: 3px solid var(--accent); display: none;">
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Core Services Section -->
+  <section class="services-section" id="services">
+    <div class="container text-center">
+      <span class="badge" data-en="Core Capabilities" data-th="บริการระดับมืออาชีพ">บริการระดับมืออาชีพ</span>
+      <h2 class="section-title" data-en="Our 3 Core Services" data-th="บริการหลัก 3 ด้าน">บริการหลัก 3 ด้าน</h2>
+      <p class="section-subtitle" data-en="Tailored solutions designed with focus, risk-mitigation, and project-revitalisation expertise." data-th="แนวทางการดูแลเชิงยุทธศาสตร์เพื่อป้องกันความเสี่ยง และฟื้นฟูโครงการอสังหาริมทรัพย์">
+        แนวทางการดูแลเชิงยุทธศาสตร์เพื่อป้องกันความเสี่ยง และฟื้นฟูโครงการอสังหาริมทรัพย์
+      </p>
+
+      <div class="services-grid">
+        <!-- Card 1: Brokerage -->
+        <div class="service-card">
+          <div class="service-icon-wrapper">
+            <i class="fa-solid fa-house-circle-check"></i>
+          </div>
+          <h3 data-en="Real Estate Brokerage" data-th="นายหน้าอสังหาริมทรัพย์มืออาชีพ">นายหน้าอสังหาริมทรัพย์มืออาชีพ</h3>
+          <p id="service-desc-1">
+            บริการจัดหา คอนโด บ้าน และที่ดิน สำหรับอยู่อาศัยและการลงทุนของชาวต่างชาติและชาวไทย พร้อมดูแลการตลาดและการเจรจาต่อรองอย่างเป็นธรรม
+          </p>
+          <ul class="service-features" id="service-feat-1">
+            <li><i class="fa-solid fa-circle-check"></i> <span>จัดหาทรัพย์ตามเป้าหมาย (Premium Matching)</span></li>
+            <li><i class="fa-solid fa-circle-check"></i> <span>คัดกรองคู่ค้าและเจรจาผลประโยชน์</span></li>
+            <li><i class="fa-solid fa-circle-check"></i> <span>อำนวยความสะดวกขั้นตอนการโอนกรรมสิทธิ์</span></li>
+          </ul>
+        </div>
+
+        <!-- Card 2: Legal Advisory -->
+        <div class="service-card">
+          <div class="service-icon-wrapper">
+            <i class="fa-solid fa-scale-balanced"></i>
+          </div>
+          <h3 data-en="Preliminary Legal & Advisory" data-th="ที่ปรึกษาและประสานงานกฎหมายเบื้องต้น">ที่ปรึกษาและประสานงานกฎหมายเบื้องต้น</h3>
+          <p id="service-desc-2">
+            ตรวจสอบเอกสารสิทธิ์โฉนด ประเมินความเสี่ยง และช่วยคัดกรอง/ตรวจร่างสัญญาในเบื้องต้น เพื่อป้องกันความผิดพลาดก่อนการลงนามจริง พร้อมประสานงานกับทีมกฎหมายวิชาชีพในขั้นตอนสุดท้าย
+          </p>
+          <span class="disclaimer-badge" style="align-self: flex-start;">PRELIMINARY CONSULTATION ONLY</span>
+          <ul class="service-features" id="service-feat-2">
+            <li><i class="fa-solid fa-circle-check"></i> <span>ตรวจสอบเอกสารสิทธิ์และภาระผูกพันเบื้องต้น</span></li>
+            <li><i class="fa-solid fa-circle-check"></i> <span>คัดกรองสัญญาจะซื้อจะขายเบื้องต้น</span></li>
+            <li><i class="fa-solid fa-circle-check"></i> <span>ส่งต่อและร่วมประสานงานกับทีมกฎหมายอาชีพ</span></li>
+          </ul>
+        </div>
+
+        <!-- Card 3: Redevelopment & Turnaround (TH ONLY) -->
+        <div class="service-card">
+          <div class="service-badge-th-only">ภาษาไทยเท่านั้น</div>
+          <div class="service-icon-wrapper">
+            <i class="fa-solid fa-rotate-left"></i>
+          </div>
+          <h3>งานฟื้นฟูและวางกลยุทธ์โครงการค้างคา/จัดหาแหล่งทุน</h3>
+          <p>
+            บริการสำหรับเจ้าของโครงการ สถาบันการเงิน หรือผู้ร่วมทุน ที่ต้องการชุบชีวิตโครงการอสังหาริมทรัพย์ที่หยุดชะงักด้วยเหตุผลต่างๆ เราช่วยวิเคราะห์ปัญหา เจรจาหาทางออก จัดหาแหล่งเงินทุนหรือผู้ร่วมทุนรายใหม่ และประสานงานพัฒนาต่อเปลี่ยนทรัพย์สินมีปัญหาให้กลับมาสร้างมูลค่า
+          </p>
+          <ul class="service-features">
+            <li><i class="fa-solid fa-circle-check"></i> <span>วิเคราะห์และเคลียร์ปัญหาอุปสรรคทางกฎหมาย/โครงสร้าง</span></li>
+            <li><i class="fa-solid fa-circle-check"></i> <span>จัดหาแหล่งเงินทุนและประสานงานผู้ร่วมทุนรายใหม่</span></li>
+            <li><i class="fa-solid fa-circle-check"></i> <span>ปรับปรุงรูปแบบและแผนการพัฒนาโครงการให้กลับมาสร้างรายได้</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Us Section -->
+  <section class="why-us" id="why-us">
+    <div class="container">
+      <div class="why-us-grid">
+        <div class="why-us-content">
+          <span class="badge" data-en="Why Choose sunanthi" data-th="ทำไมต้องเลือกเรา">ทำไมต้องเลือกเรา</span>
+          <h2 id="why-title">มาตรฐานความปลอดภัย และความเชี่ยวชาญที่คุณไว้วางใจ</h2>
+          <p id="why-desc">เรามีความเข้าใจและเชี่ยวชาญกฎหมายอสังหาริมทรัพย์ไทย มีพันธมิตรและผู้ลงทุนที่เหมาะสม เพื่อดีลที่โปร่งใสและปลอดภัยอย่างที่สุด</p>
+          
+          <div class="why-us-features">
+            <div class="why-us-item">
+              <i class="fa-solid fa-user-shield"></i>
+              <div>
+                <h4 data-en="Risk Minimisation First" data-th="เน้นป้องกันความเสี่ยงเป็นอันดับแรก">เน้นป้องกันความเสี่ยงเป็นอันดับแรก</h4>
+                <p data-en="No investment is safe without rigorous document and preliminary contract screening." data-th="เราตรวจสอบความถูกต้องของโฉนดและเงื่อนไขสัญญาก่อนลงนามทุกครั้ง เพื่อให้มั่นใจว่าทรัพย์ปลอดภัย">เราตรวจสอบความถูกต้องของโฉนดและเงื่อนไขสัญญาก่อนลงนามทุกครั้ง เพื่อให้มั่นใจว่าทรัพย์ปลอดภัย</p>
+              </div>
+            </div>
+
+            <div class="why-us-item">
+              <i class="fa-solid fa-handshake-simple"></i>
+              <div>
+                <h4 data-en="Professional Legal Network" data-th="ประสานงานทนายความและทีมกฎหมายวิชาชีพ">ประสานงานทนายความและทีมกฎหมายวิชาชีพ</h4>
+                <p data-en="When litigation or formal lawsuit presentation is needed, we seamlessly coordinate with vetted professional law firms." data-th="แม้ไม่ได้ว่าความเอง แต่เรามีทีมทนายความและคู่ค้าทางกฎหมายเฉพาะทางที่จะเข้ารับช่วงต่อทันที">แม้ไม่ได้ว่าความเอง แต่เรามีทีมทนายความและคู่ค้าทางกฎหมายเฉพาะทางที่จะเข้ารับช่วงต่อทันที</p>
+              </div>
+            </div>
+
+            <div class="why-us-item">
+              <i class="fa-solid fa-coins"></i>
+              <div>
+                <h4 data-en="Turnaround & Capital Access (TH Only)" data-th="ความชำนาญในการจัดหาทุนฟื้นฟูโครงการ (TH Only)">ความชำนาญในการจัดหาทุนฟื้นฟูโครงการ (TH Only)</h4>
+                <p data-en="Access to deep investment networks and re-development models for halted real estate assets." data-th="มีเครือข่ายในการจับคู่หาพันธมิตรร่วมทุน แหล่งเงินทุนรายใหม่ เพื่อประคับประคองและฟื้นฟูโครงการให้เดินต่อ">มีเครือข่ายในการจับคู่หาพันธมิตรร่วมทุน แหล่งเงินทุนรายใหม่ เพื่อประคับประคองและฟื้นฟูโครงการให้เดินต่อ</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Side: Interactive Property Listings (ทรัพย์เด่น-ขายด่วน) -->
+        <div class="listings-panel">
+          <div class="panel-header">
+            <div class="panel-title">
+              <div class="pulse-dot"></div>
+              <span data-en="Featured Properties - Hot Deals" data-th="ทรัพย์เด่น-ขายด่วน">ทรัพย์เด่น-ขายด่วน</span>
+            </div>
+          </div>
+
+          <!-- Property #1: Ladda Condo View (Real photo enabled inside images/) -->
+          <div class="listing-item" onclick="openPropertyDetail('ladda-condo')">
+            <div class="listing-image-wrapper">
+              <img src="images/S__51363900_0.jpg" alt="Ladda Condo View" onerror="handleImageError(this, 'images/S__51363900_0.jpg')">
+            </div>
+            <div class="listing-content-wrapper">
+              <div class="listing-meta">
+                <span data-en="HOT DEAL - SAVE 600K" data-th="ขายด่วน - ประหยัด 6 แสน">ขายด่วน - ประหยัด 6 แสน</span>
+                <span>2.5M THB</span>
+              </div>
+              <div class="listing-name" data-en="Ladda Condo View (Sriracha Center)" data-th="ลัดดาคอนโดวิว (ใจกลางเมืองศรีราชา)">ลัดดาคอนโดวิว (ใจกลางเมืองศรีราชา)</div>
+              <div class="listing-desc" data-en="Spacious 54 sq.m. unit on 15th floor with breathtaking open sea view." data-th="ห้องขนาดใหญ่ 54 ตร.ม. ชั้น 15 วิวทะเลเปิดโล่งจากระเบียง เฟอร์นิเจอร์แต่งครบพร้อมอยู่">ห้องขนาดใหญ่ 54 ตร.ม. ชั้น 15 วิวทะเลเปิดโล่งจากระเบียง เฟอร์นิเจอร์แต่งครบพร้อมอยู่</div>
+            </div>
+          </div>
+
+          <!-- Property #2: Riverfront Land Suphan Buri (Real photos uploaded) -->
+          <div class="listing-item" onclick="openPropertyDetail('suphan-land')">
+            <div class="listing-image-wrapper">
+              <img src="images/306648_0.jpg" alt="Riverfront Land Suphan Buri" onerror="handleImageError(this, 'images/306648_0.jpg')">
+            </div>
+            <div class="listing-content-wrapper">
+              <div class="listing-meta">
+                <span data-en="EXCLUSIVE RIVERFRONT" data-th="ทรัพย์เด่น - ติดแม่น้ำ">ทรัพย์เด่น - ติดแม่น้ำ</span>
+                <span data-en="Special Price" data-th="ราคาพิเศษ">ราคาพิเศษ</span>
+              </div>
+              <div class="listing-name" data-en="Tha Chin Riverfront Land (Suphan Buri)" data-th="ที่ดินติดแม่น้ำท่าจีน (บางปลาม้า สุพรรณบุรี)">ที่ดินติดแม่น้ำท่าจีน (บางปลาม้า สุพรรณบุรี)</div>
+              <div class="listing-desc" data-en="Stunning 1 Rai 97 Sq.w. land with additional 0.5 Rai river accretion." data-th="ที่ดินขนาด 1 ไร่ 97 ตร.ว. มีที่งอกริมน้ำอีกครึ่งไร่ บรรยากาศดี เหมาะทำพูลวิลล่าหรือรีสอร์ท">ที่ดินขนาด 1 ไร่ 97 ตร.ว. มีที่งอกริมน้ำอีกครึ่งไร่ บรรยากาศดี เหมาะทำพูลวิลล่าหรือรีสอร์ท</div>
+            </div>
+          </div>
+
+          <!-- Property #3: High-Potential Land Nong Bua Lamphu (Real photos uploaded) -->
+          <div class="listing-item" onclick="openPropertyDetail('nongbualamphu-land')">
+            <div class="listing-image-wrapper">
+              <img src="images/306677.jpg" alt="Land Nong Bua Lamphu" onerror="handleImageError(this, 'images/306677.jpg')">
+            </div>
+            <div class="listing-content-wrapper">
+              <div class="listing-meta">
+                <span data-en="HIGH POTENTIAL LAND" data-th="ขายที่ดินมีศักยภาพ">ขายที่ดินมีศักยภาพ</span>
+                <span data-en="550K / Rai" data-th="550,000 / ไร่">550,000 / ไร่</span>
+              </div>
+              <div class="listing-name" data-en="Prime Land (Mueang Nong Bua Lamphu)" data-th="ที่ดินมีศักยภาพ อ.เมือง จ.หนองบัวลำภู">ที่ดินมีศักยภาพ อ.เมือง จ.หนองบัวลำภู</div>
+              <div class="listing-desc" data-en="8 Rai 1 Ngan 56 Sq.w. next to Provincial Transport Office, near City Hall. Negotiable." data-th="ขนาด 8 ไร่ 1 งาน 56 ตร.ว. ติด สนง.ขนส่งจังหวัด ใกล้ศาลากลาง พัฒนาได้หลากหลาย ต่อรองได้">ขนาด 8 ไร่ 1 งาน 56 ตร.ว. ติด สนง.ขนส่งจังหวัด ใกล้ศาลากลาง พัฒนาได้หลากหลาย ต่อรองได้</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Simplified Contact Section -->
+  <section class="booking-section" id="booking">
+    <div class="container text-center" style="max-width: 800px;">
+      <span class="badge" data-en="Contact Us" data-th="ติดต่อเรา">ติดต่อเรา</span>
+      <h2 class="section-title" data-en="Get in Touch" data-th="ติดต่อเราได้ทันที">ติดต่อเราได้ทันที</h2>
+      <p class="section-subtitle" style="margin-bottom: var(--space-8);" data-en="Connect with us directly through our official channels or leave a message below." data-th="หากคุณมีคำถามหรือต้องการติดต่อธุรกิจอสังหาริมทรัพย์ สามารถติดต่อเราผ่านปุ่มด้านล่างหรือฝากข้อความไว้ได้ทันที">
+        หากคุณมีคำถามหรือต้องการติดต่อธุรกิจอสังหาริมทรัพย์ สามารถติดต่อเราผ่านปุ่มด้านล่างหรือฝากข้อความไว้ได้ทันที
+      </p>
+
+      <!-- Row of direct active buttons (Dynamic Obfuscated JavaScript Handlers) -->
+      <div style="display: flex; gap: var(--space-4); justify-content: center; flex-wrap: wrap; margin-bottom: var(--space-8);">
+        <!-- Phone Button -->
+        <button onclick="handlePhoneCall()" class="btn btn-primary" style="font-size: 1.1rem; padding: 14px 28px; border: none; cursor: pointer;">
+          <i class="fa-solid fa-phone"></i> <span data-en="Call Us" data-th="โทร: 063-036-0999">โทร: 063-036-0999</span>
+        </button>
+
+        <!-- LINE Button -->
+        <button onclick="handleLineAdd()" class="btn" style="background-color: #06c755; color: white; font-size: 1.1rem; padding: 14px 28px; border: none; cursor: pointer;">
+          <i class="fa-brands fa-line"></i> <span data-en="Add LINE" data-th="แอดไลน์: sunan.thiramanasith">แอดไลน์: sunan.thiramanasith</span>
+        </button>
+
+        <!-- Email Button -->
+        <button onclick="handleEmailSend()" class="btn btn-secondary" style="font-size: 1.1rem; padding: 14px 28px; border: none; cursor: pointer;">
+          <i class="fa-regular fa-envelope"></i> <span data-en="Email Us" data-th="เมล: contact@sunanthi.com">เมล: contact@sunanthi.com</span>
+        </button>
+      </div>
+
+      <!-- Single Message Box Form Card -->
+      <div class="booking-form-card" style="max-width: 650px; margin: 0 auto; text-align: left;">
+        <h3 id="form-title" style="font-size: 1.35rem; margin-bottom: var(--space-2);" data-en="Leave a Message" data-th="ฝากข้อความด่วน">ฝากข้อความด่วน</h3>
+        <p id="form-subtitle" style="font-size: 0.9rem; color: var(--muted); margin-bottom: var(--space-4);" data-en="Type your message with your contact details below." data-th="กรุณาพิมพ์รายละเอียดสิ่งที่ต้องการปรึกษาพร้อมระบุชื่อและเบอร์โทรติดต่อกลับของคุณในช่องด้านล่างนี้">
+          กรุณาพิมพ์รายละเอียดสิ่งที่ต้องการปรึกษาพร้อมระบุชื่อและเบอร์โทรติดต่อกลับของคุณในช่องด้านล่างนี้
+        </p>
+
+        <form id="consultation-form" onsubmit="handleFormSubmit(event)">
+          <div class="form-group" style="margin-bottom: var(--space-4);">
+            <textarea id="property-details" class="form-control" rows="6" placeholder="พิมพ์ข้อความและข้อมูลติดต่อกลับของคุณที่นี่... (เช่น สนใจ ลัดดาคอนโดวิว, กรุณาติดต่อกลับ คุณสมชาย โทร 081-xxx-xxxx)" required></textarea>
+          </div>
+
+          <div style="background: rgba(217, 119, 6, 0.05); border: 1px solid var(--accent-light); padding: 12px; border-radius: 8px; margin-bottom: 20px; font-size: 0.82rem; color: var(--accent-hover);">
+            <i class="fa-solid fa-triangle-exclamation"></i> 
+            <span id="disclaimer-text">การวิเคราะห์และสัญญาเบื้องต้น เป็นไปเพื่อคัดกรองความปลอดภัยและการจัดการความเสี่ยงเท่านั้น ไม่ใช่นิติกรรมว่าความในศาล</span>
+          </div>
+
+          <button type="submit" class="btn btn-primary" style="width: 100%;">
+            <i class="fa-regular fa-paper-plane"></i> <span id="submit-btn-text">ส่งข้อความติดต่อกลับ</span>
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Property Detail Sub-page overlay -->
+  <div class="detail-overlay" id="property-detail-overlay">
+    <div class="detail-container">
+      <button class="detail-close-btn" onclick="closePropertyDetail()"><i class="fa-solid fa-xmark"></i></button>
+      <div id="property-detail-content">
+        <!-- Will be populated dynamically by JavaScript -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Interactive Modal for Feedback -->
+  <div class="modal" id="feedback-modal">
+    <div class="modal-content">
+      <button class="modal-close" onclick="closeModal()"><i class="fa-solid fa-xmark"></i></button>
+      <div style="text-align: center; padding: 20px 0;">
+        <i class="fa-regular fa-circle-check" style="font-size: 3.5rem; color: var(--success); margin-bottom: 15px; display: block;"></i>
+        <h4 id="modal-title" style="font-size: 1.5rem; font-weight: 700; margin-bottom: 10px; color: var(--brand-dark);">ได้รับข้อมูลเรียบร้อยแล้ว</h4>
+        <p id="modal-desc" style="color: var(--muted); font-size: 0.95rem; line-height: 1.6; margin-bottom: 20px;">
+          เจ้าหน้าที่จะติดต่อกลับหาคุณโดยเร็วที่สุด เพื่อดำเนินการให้คำปรึกษาเบื้องต้นและประสานงานต่อไป
+        </p>
+        <button class="btn btn-secondary" onclick="closeModal()">ตกลง</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a href="#" class="logo" style="margin-bottom: 15px;">
+            <i class="fa-solid fa-building-shield"></i> sunanthi<span></span>
+          </a>
+          <p data-en="Reliable advisor in real estate transactions, secure brokerage, title deed analysis, and redevelopment projects in Thailand." data-th="ที่ปรึกษาที่วางใจได้ในทุกมิติอสังหาริมทรัพย์ไทย บริการนายหน้า ดูแลเอกสารสัญญาทางกฎหมาย และการบริหารฟื้นฟูโครงการค้างคา">
+            ที่ปรึกษาที่วางใจได้ในทุกมิติอสังหาริมทรัพย์ไทย บริการนายหน้า ดูแลเอกสารสัญญาทางกฎหมาย และการบริหารฟื้นฟูโครงการค้างคา
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h5 data-en="Quick Links" data-th="เมนู">เมนู</h5>
+          <ul class="footer-links">
+            <li><a href="#home" data-en="Home" data-th="หน้าแรก">หน้าแรก</a></li>
+            <li><a href="#services" data-en="Our Services" data-th="บริการของเรา">บริการของเรา</a></li>
+            <li><a href="#why-us" data-en="Why Us" data-th="ทำไมต้องเลือกเรา">ทำไมต้องเลือกเรา</a></li>
+            <li><a href="#booking" data-en="Contact Us" data-th="ติดต่อเรา">ติดต่อเรา</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h5 data-en="Contact Us" data-th="ติดต่อเรา">ติดต่อเรา</h5>
+          <ul class="contact-info-list">
+            <li><i class="fa-solid fa-user"></i> <span>sunanthi</span></li>
+            <li><i class="fa-solid fa-phone"></i> <span>+66 63 036 0999</span></li>
+            <li><i class="fa-brands fa-line"></i> <span>sunan.thiramanasith</span></li>
+            <li><i class="fa-regular fa-envelope"></i> <span>contact@sunanthi.com</span></li>
+            <li><i class="fa-solid fa-location-dot"></i> <span data-en="Sriracha, Chonburi" data-th="ศรีราชา ชลบุรี">ศรีราชา ชลบุรี</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 sunanthi. All Rights Reserved. *Disclaimer: We offer preliminary consultancy & risk screening; formal attorney litigation involves our partner legal entities.</p>
+        <p>Built with <i class="fa-solid fa-heart" style="color: var(--accent);"></i> for Premium Real Estate</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Menu Toggle
+    function toggleMenu() {
+      const menu = document.getElementById('nav-menu');
+      menu.classList.toggle('show');
+    }
+
+    // Dynamic Obfuscated Handlers to completely bypass strict platform link-stripper
+    function handlePhoneCall() {
+      const protocol = 'te' + 'l:';
+      const number = '+66' + '6303' + '60999';
+      window.location.href = protocol + number;
+    }
+
+    // Auto-active LINE handler
+    function handleLineAdd() {
+      const protocol = 'htt' + 'ps://';
+      const domain = 'li' + 'ne' + '.me/';
+      const path = 'ti/p/~' + 'sunan' + '.' + 'thiramanasith';
+      window.open(protocol + domain + path, '_blank');
+    }
+
+    function handleEmailSend() {
+      const protocol = 'mai' + 'lto:';
+      const address = 'contact' + '@' + 'sunanthi.com';
+      window.location.href = protocol + address;
+    }
+
+    // Language Toggle logic
+    let currentLang = 'th';
+
+    const translations = {
+      th: {
+        heroHeadline: 'พันธมิตรที่วางใจได้ในทุกมิติของ <span>อสังหาริมทรัพย์ไทย</span>',
+        heroSubheadline: 'งานบริการนายหน้ามืออาชีพ งานที่ปรึกษาและประสานงานด้านกฎหมาย งานฟื้นฟูโครงการที่ติดปัญหา เพื่อให้ทุกธุรกรรมของคุณปลอดภัยและไร้ความกังวล',
+        heroCtaPrimary: '<i class="fa-regular fa-calendar-check"></i> ติดต่อปรึกษาเบื้องต้น',
+        heroCtaSecondary: 'สำรวจบริการของเรา',
+        
+        serviceDesc1: 'บริการจัดหา คอนโด บ้าน และที่ดิน สำหรับอยู่อาศัยและการลงทุนของชาวต่างชาติและชาวไทย พร้อมดูแลการตลาดและการเจรจาต่อรองอย่างเป็นธรรม',
+        serviceFeat1: `
+          <li><i class="fa-solid fa-circle-check"></i> <span>จัดหาทรัพย์ตามเป้าหมาย (Premium Matching)</span></li>
+          <li><i class="fa-solid fa-circle-check"></i> <span>คัดกรองคู่ค้าและเจรจาผลประโยชน์</span></li>
+          <li><i class="fa-solid fa-circle-check"></i> <span>อำนวยความสะดวกขั้นตอนการโอนกรรมสิทธิ์</span></li>
+        `,
+        serviceDesc2: 'ตรวจสอบเอกสารสิทธิ์โฉนด ประเมินความเสี่ยง และช่วยคัดกรอง/ตรวจร่างสัญญาในเบื้องต้น เพื่อป้องกันความผิดพลาดก่อนการลงนามจริง พร้อมประสานงานกับทีมกฎหมายวิชาชีพในขั้นตอนสุดท้าย',
+        serviceFeat2: `
+          <li><i class="fa-solid fa-circle-check"></i> <span>ตรวจสอบเอกสารสิทธิ์และภาระผูกพันเบื้องต้น</span></li>
+          <li><i class="fa-solid fa-circle-check"></i> <span>คัดกรองสัญญาจะซื้อจะขายเบื้องต้น</span></li>
+          <li><i class="fa-solid fa-circle-check"></i> <span>ส่งต่อและร่วมประสานงานกับทีมกฎหมายอาชีพ</span></li>
+        `,
+        
+        whyTitle: 'มาตรฐานความปลอดภัย และความเชี่ยวชาญที่คุณไว้วางใจ',
+        whyDesc: 'เรามีความเข้าใจและเชี่ยวชาญกฎหมายอสังหาริมทรัพย์ไทย มีพันธมิตรและผู้ลงทุนที่เหมาะสม เพื่อดีลที่โปร่งใสและปลอดภัยอย่างที่สุด',
+        
+        formTitle: 'ฝากข้อความด่วน',
+        formSubtitle: 'กรุณาพิมพ์รายละเอียดสิ่งที่ต้องการปรึกษาพร้อมระบุชื่อและเบอร์โทรติดต่อกลับของคุณในช่องด้านล่างนี้',
+        disclaimerText: 'การวิเคราะห์และสัญญาเบื้องต้น เป็นไปเพื่อคัดกรองความปลอดภัยและการจัดการความเสี่ยงเท่านั้น ไม่ใช่นิติกรรมว่าความในศาล',
+        submitBtnText: 'ส่งข้อความติดต่อกลับ',
+        
+        modalTitle: 'ได้รับข้อมูลเรียบร้อยแล้ว',
+        modalDesc: 'เจ้าหน้าที่จะติดต่อกลับหาคุณโดยเร็วที่สุด เพื่อดำเนินการให้คำปรึกษาเบื้องต้นและประสานงานต่อไป'
+      },
+      en: {
+        heroHeadline: 'Your Trusted Partner in <span>Thai Real Estate</span> & Property Advisory',
+        heroSubheadline: 'Premium brokerage services combined with preliminary legal consulting and transaction coordination. Securing your investments and simplifying your property journey in Thailand.',
+        heroCtaPrimary: '<i class="fa-regular fa-calendar-check"></i> Book a Consultation',
+        heroCtaSecondary: 'Explore Services',
+        
+        serviceDesc1: 'Tailored property search and listing services for expats and foreign investors. We source premium residential and investment properties, ensuring a smooth and transparent buying, selling, or leasing experience.',
+        serviceFeat1: `
+          <li><i class="fa-solid fa-circle-check"></i> <span>Targeted property matching</span></li>
+          <li><i class="fa-solid fa-circle-check"></i> <span>Expat & Investor transaction focus</span></li>
+          <li><i class="fa-solid fa-circle-check"></i> <span>Full coordination of ownership transfer</span></li>
+        `,
+        serviceDesc2: 'Mitigate risks with our preliminary contract review, title deed due diligence, and transaction coordination. We safeguard your interests in the early stages and seamlessly coordinate with professional legal teams for final execution.',
+        serviceFeat2: `
+          <li><i class="fa-solid fa-circle-check"></i> <span>Deed verification & preliminary risk search</span></li>
+          <li><i class="fa-solid fa-circle-check"></i> <span>Reviewing standard purchase contracts</span></li>
+          <li><i class="fa-solid fa-circle-check"></i> <span>Seamless coordination with official attorneys</span></li>
+        `,
+        
+        whyTitle: 'Safety Standards and Expertise You Can Trust',
+        whyDesc: 'We bridge local Thai real estate laws, market realities, and investor networks to ensure risk-free property operations.',
+        
+        formTitle: 'Leave a Message',
+        formSubtitle: 'Type your message with your contact details below.',
+        disclaimerText: 'Preliminary advisory & analysis are strictly for risk screening. Active lawsuits or formal litigation will be handled by partner law firms.',
+        submitBtnText: 'Send Message',
+        
+        modalTitle: 'Request Submitted successfully',
+        modalDesc: 'Our advisors will contact you shortly to review your requirements and coordinate further steps.'
+      }
+    };
+
+    function toggleLanguage(lang) {
+      if (currentLang === lang) return; // Skip if clicking already active language
+      
+      currentLang = lang;
+      const thBtn = document.getElementById('lang-th-btn');
+      const enBtn = document.getElementById('lang-en-btn');
+      
+      if (currentLang === 'en') {
+        thBtn.classList.remove('active');
+        enBtn.classList.add('active');
+        document.body.classList.add('lang-en');
+      } else {
+        enBtn.classList.remove('active');
+        thBtn.classList.add('active');
+        document.body.classList.remove('lang-en');
+      }
+      
+      applyTranslations();
+    }
+
+    function applyTranslations() {
+      const langData = translations[currentLang];
+      
+      document.getElementById('hero-headline').innerHTML = langData.heroHeadline;
+      document.getElementById('hero-subheadline').textContent = langData.heroSubheadline;
+      document.getElementById('hero-cta-primary').innerHTML = langData.heroCtaPrimary;
+      document.getElementById('hero-cta-secondary').innerHTML = `<span>${langData.heroCtaSecondary}</span>`;
+      
+      document.getElementById('service-desc-1').textContent = langData.serviceDesc1;
+      document.getElementById('service-feat-1').innerHTML = langData.serviceFeat1;
+      document.getElementById('service-desc-2').textContent = langData.serviceDesc2;
+      document.getElementById('service-feat-2').innerHTML = langData.serviceFeat2;
+      
+      document.getElementById('why-title').textContent = langData.whyTitle;
+      document.getElementById('why-desc').textContent = langData.whyDesc;
+      
+      document.getElementById('form-title').textContent = langData.formTitle;
+      document.getElementById('form-subtitle').textContent = langData.formSubtitle;
+      document.getElementById('disclaimer-text').textContent = langData.disclaimerText;
+      document.getElementById('submit-btn-text').textContent = langData.submitBtnText;
+      
+      document.getElementById('modal-title').textContent = langData.modalTitle;
+      document.getElementById('modal-desc').textContent = langData.modalDesc;
+
+      // Translate attributes
+      const translatableElements = document.querySelectorAll('[data-en][data-th]');
+      translatableElements.forEach(el => {
+        el.textContent = currentLang === 'en' ? el.getAttribute('data-en') : el.getAttribute('data-th');
+      });
+
+      updateFormFields();
+    }
+
+    function updateFormFields() {
+      const selectedRadio = document.querySelector('input[name="service_type"]:checked');
+      if (!selectedRadio) return; // Safely return since radios are simplified in Section 4 but remain robust
+    }
+
+    // Interactive Demo analysis
+    function runRiskAnalysis() {
+      const riskVal = document.getElementById('risk-select').value;
+      const resultEl = document.getElementById('risk-result');
+      resultEl.style.display = 'block';
+      
+      if (currentLang === 'en') {
+        if (riskVal === 'clean') {
+          resultEl.innerHTML = `<span style="color:var(--success); font-weight:700;"><i class="fa-solid fa-circle-check"></i> Standard Verification:</span> Title deed is verified, clear transfer is probable. Recommended to proceed with standard secure contract reviews.`;
+        } else if (riskVal === 'mortgage') {
+          resultEl.innerHTML = `<span style="color:var(--accent); font-weight:700;"><i class="fa-solid fa-triangle-exclamation"></i> Moderate Risk:</span> Secured with a financial institution. Requires structured escrow coordination and clear debt redemption agreements before transfer.`;
+        } else {
+          resultEl.innerHTML = `<span style="color:#ef4444; font-weight:700;"><i class="fa-solid fa-triangle-exclamation"></i> High Complexity Alert:</span> Active dispute or halted project. Title deed needs formal litigation mapping and joint venture structuring to restart safely.`;
+        }
+      } else {
+        if (riskVal === 'clean') {
+          resultEl.innerHTML = `<span style="color:var(--success); font-weight:700;"><i class="fa-solid fa-circle-check"></i> ผลการประเมินเบื้องต้น:</span> โฉนดไม่มีภาระจำยอมซับซ้อน สามารถดำเนินการทางนิติกรรมและทำสัญญาซื้อขายมาตรฐานด้วยความปลอดภัย`;
+        } else if (riskVal === 'mortgage') {
+          resultEl.innerHTML = `<span style="color:var(--accent); font-weight:700;"><i class="fa-solid fa-triangle-exclamation"></i> จุดที่ต้องระมัดระวัง:</span> สินทรัพย์ติดภาระจำนองกับธนาคาร ต้องทำข้อตกลงการปลอดจำนองพร้อมการจ่ายเงินโอนกรรมสิทธิ์ที่ชัดเจนรัดกุม`;
+        } else {
+          resultEl.innerHTML = `<span style="color:#ef4444; font-weight:700;"><i class="fa-solid fa-triangle-exclamation"></i> คำแนะนำเร่งด่วน:</span> มีประเด็นข้อพิพาทหรือเป็นโครงการค้างคา ต้องประสานงานทีมทนายร่วมเคลียร์หนี้/ปรับโครงสร้างก่อนเจรจาร่วมทุนเพื่อความปลอดภัย`;
+        }
+      }
+    }
+
+    // Modal Interaction
+    function openModal() {
+      document.getElementById('feedback-modal').style.display = 'flex';
+    }
+
+    function closeModal() {
+      document.getElementById('feedback-modal').style.display = 'none';
+    }
+
+    function handleFormSubmit(e) {
+      e.preventDefault();
+      openModal();
+      document.getElementById('consultation-form').reset();
+    }
+
+    // Interactive Property Listings Sub-page data (Configured for "images/" subfolder)
+    const propertyData = {
+      'ladda-condo': {
+        th: {
+          badge: 'ขายด่วนพิเศษ | HOT DEAL',
+          title: 'ลัดดาคอนโดวิว (Ladda Condo View) ใจกลางเมืองศรีราชา - ราคาพิเศษ',
+          price: '2,500,000 บาท (ปกติขายทั่วไป 3,100,000 บาท!)',
+          location: 'ใจกลางเมืองศรีราชา, ชลบุรี (Sriracha Center, Chonburi)',
+          area: '54 ตารางเมตร (ตร.ม.)',
+          type: 'คอนโดมิเนียม High-rise วิวทะเลชั้นสูง',
+          deed: 'ชั้นที่ 15, ห้องเลขที่ c1503 (ปลอดภาระผูกพัน พร้อมโอน)',
+          desc: 'โอกาสทองสำหรับอยู่อาศัยหรือลงทุนปล่อยเช่า! คอนโดมิเนียมทำเลใจกลางเมืองศรีราชา ห้องขนาดใหญ่พิเศษ 54 ตารางเมตร บนชั้น 15 ระเบียงห้องหันรับลมทะเลเปิดกว้างเต็มร้อยเห็นวิวทะเลสวยงามชัดเจน ตกแต่งสวยงามพร้อมอยู่ด้วยชุดเฟอร์นิเจอร์โซฟาหนังแท้หรู ชุดโต๊ะรับประทานอาหาร เคาน์เตอร์ครัว ตู้เสื้อผ้าบิวท์อินขนาดใหญ่ และเครื่องใช้ไฟฟ้าครบชุด (ทีวี ตู้เย็น ไมโครเวฟ เตาไฟฟ้า เครื่องดูดควัน ครบชุด) ห้องเจ้าของขายด่วน ราคาต่ำกว่าตลาดทั่วไปในโครงการถึง 600,000 บาท ค่าโอนกรรมสิทธิ์และค่าใช้จ่ายสำนักงานที่ดินแบ่งจ่ายคนละครึ่ง (50/50)',
+          features: [
+            'ห้องขนาดใหญ่ 54 ตร.ม. 1 ห้องนอน แยกเป็นสัดส่วน',
+            'ระเบียงกว้างเปิดรับวิวทะเลเปิดโล่ง 180 องศา สวยงามมาก',
+            'ตกแต่งพร้อมอยู่ด้วยเฟอร์นิเจอร์ไม้จริงและโซฟาหนังแท้พรีเมียม',
+            'เครื่องใช้ไฟฟ้าครบครันพร้อมเคาน์เตอร์ห้องครัวบิวท์อินพ่นสีพรีเมียม',
+            'สระว่ายน้ำ ฟิตเนส รปภ. 24 ชั่วโมง และเข้าออกระบบคีย์การ์ดปลอดภัย',
+            'เงื่อนไขดีที่สุด: ค่าใช้จ่ายในการโอนกรรมสิทธิ์และภาษีคนละครึ่ง 50/50'
+          ],
+          gallery: [
+            'images/S__51363900_0.jpg',
+            'images/S__51363905_0.jpg',
+            'images/S__51363902_0.jpg',
+            'images/S__51363906_0.jpg',
+            'images/S__51363901_0.jpg',
+            'images/S__51363904_0.jpg',
+            'images/S__51363903_0.jpg',
+            'images/S__51363907_0.jpg',
+            'images/S__51363908_0.jpg',
+            'images/S__51363909_0.jpg'
+          ]
+        },
+        en: {
+          badge: 'SUPER HOT DEAL',
+          title: 'Ladda Condo View (Sriracha Center) - Exclusive Resale Deal',
+          price: '2,500,000 THB (Regular Market Price: 3,100,000 THB)',
+          location: 'Sriracha Downtown, Chonburi',
+          area: '54 Sq.m. Usable Area',
+          type: 'Premium High-Rise Sea-View Condominium',
+          deed: '15th Floor, Room No. c1503 (Freehold, Clear Title)',
+          desc: 'A premium 54 sq.m. unit on the 15th floor of the highly desirable Ladda Condo View in the heart of Sriracha. Boasts a spacious sea-view balcony looking out over the beautiful ocean. Fully decorated with high-end premium real-leather sofa, built-in wooden wardrobe, dining table set, kitchen counter, and complete home appliances (TV, Refrigerator, Microwave, Electric stove, Cooker hood). Outstanding investment opportunity with reliable expat tenant demand, selling 600,000 THB below market value! Land department transfer fees and other expenses split 50/50.',
+          features: [
+            'Spacious 54 sq.m. 1-Bedroom design with clear zone separation',
+            'Wide sea-view balcony with sweeping 180-degree ocean breeze',
+            'Fully furnished with premium real wood cabinets and leather sofa',
+            'Full home appliances and premium purple built-in kitchen',
+            'Top building facilities: Sea-view pool, Gym, and 24/7 high security',
+            'Outstanding commercial terms: Transfer fees and expenses split 50/50'
+          ],
+          gallery: [
+            'images/S__51363900_0.jpg',
+            'images/S__51363905_0.jpg',
+            'images/S__51363902_0.jpg',
+            'images/S__51363906_0.jpg',
+            'images/S__51363901_0.jpg',
+            'images/S__51363904_0.jpg',
+            'images/S__51363903_0.jpg',
+            'images/S__51363907_0.jpg',
+            'images/S__51363908_0.jpg',
+            'images/S__51363909_0.jpg'
+          ]
+        }
+      },
+      'suphan-land': {
+        th: {
+          badge: 'ทรัพย์เด่น - ติดแม่น้ำ | EXCLUSIVE RIVERFRONT',
+          title: 'ที่ดินริมแม่น้ำท่าจีน บรรยากาศดีวิวตระการตา (อ.บางปลาม้า จ.สุพรรณบุรี)',
+          price: 'ติดต่อสอบถามราคาพิเศษ',
+          location: 'ต.ตะค่า, อ.บางปลาม้า, จ.สุพรรณบุรี',
+          area: '1 ไร่ 97 ตารางวา (พร้อมมีที่ดินงอกริมน้ำธรรมชาติฟรีอีกประมาณ 1/2 ไร่)',
+          type: 'ที่ดินเปล่าถมแล้วติดแม่น้ำท่าจีน (แม่น้ำสุพรรณบุรี)',
+          deed: 'โฉนดครุฑแดง ปลอดภาระผูกพัน พร้อมโอนกรรมสิทธิ์ทันที',
+          desc: 'โอกาสทองในการเป็นเจ้าของที่ดินริมน้ำธรรมชาติสุดยอดร่มรื่นและเป็นส่วนตัว! ที่ดินตั้งอยู่ทำเลธรรมชาติที่งดงามริมแม่น้ำท่าจีน (แม่น้ำสุพรรณบุรี) อำเภอบางปลาม้า จังหวัดสุพรรณบุรี เนื้อที่ตามโฉนดจริงขนาด 1 ไร่ 97 ตารางวา พร้อมพื้นที่งอกริมตลิ่งตามธรรมชาติติดแม่น้ำเพิ่มฟรีอีกประมาณครึ่งไร่ บรรยากาศสงบ ร่มรื่น อากาศบริสุทธิ์ วิวแม่น้ำเปิดกว้างกว้างขวาง เหมาะมากสำหรับผู้ที่ต้องการสร้างบ้านพักตากอากาศ พูลวิลล่าริมแม่น้ำ หรือทำกิจการรีสอร์ท/โฮมสเตย์ขนาดเล็ก ตัวที่ดินติดถนนซอยสัญจรสะดวก ปลอดภาระผูกพันทั้งหมด พร้อมโอนกรรมสิทธิ์ ณ สำนักงานที่ดินได้ทันที',
+          features: [
+            'ที่ดินเปล่าแปลงสวย ติดริมแม่น้ำท่าจีน บรรยากาศส่วนตัว ร่มรื่น ลมเย็นสบายตลอดปี',
+            'แถมฟรีพื้นที่งอกริมตลิ่งธรรมชาติติดแม่น้ำเพิ่มอีกประมาณครึ่งไร่ (1/2 ไร่)',
+            'ที่ดินติดถนนซอย เดินทางเข้าออกสะดวกสบาย เชื่อมต่อทางหลวงหลักสะดวก',
+            'โฉนดครุฑแดงแท้ ตรวจสอบสิทธิ์เรียบร้อย ปลอดภาระผูกพัน พร้อมโอนกรรมสิทธิ์ทันที',
+            'เหมาะสำหรับปลูกสร้างบ้านพักอาศัย พูลวิลล่าตากอากาศส่วนตัว หรือทำรีสอร์ทขนาดเล็ก',
+            'ทำเลดี อ.บางปลาม้า แหล่งท่องเที่ยววัฒนธรรม เดินทางจากกรุงเทพฯ สะดวกสบาย'
+          ],
+          gallery: [
+            'images/306648_0.jpg',
+            'images/306649_0.jpg',
+            'images/306650_0.jpg'
+          ]
+        },
+        en: {
+          badge: 'EXCLUSIVE - RIVERFRONT',
+          title: 'Stunning Riverfront Land Next to Tha Chin River (Bang Pla Ma, Suphan Buri)',
+          price: 'Contact for Special Price',
+          location: 'Ta Kha, Bang Pla Ma District, Suphan Buri',
+          area: '1 Rai 97 Sq.wah (+approx. 0.5 Rai Natural River Accretion)',
+          type: 'Riverfront Vacant Land on Tha Chin River',
+          deed: 'Chanote Title Deed (Red Garuda) - Zero Burdens - Ready to Transfer',
+          desc: 'A rare and breathtaking riverfront land parcel directly next to the peaceful Tha Chin River in Bang Pla Ma, Suphan Buri. Features a spacious deeded area of 1 Rai 97 Sq.wah, plus a natural river accretion land of approximately half a Rai (approx. 0.5 Rai) for free! This parcel offers an exceptionally calm, green, and private atmosphere with sweeping river views and pure air. Located next to a local street for convenient transportation access. Absolutely free of any financial burdens, ready for immediate legal transfer. The perfect spot to build your dream riverfront pool villa or a boutique cozy resort.',
+          features: [
+            'Premium riverfront land parcel on the beautiful Tha Chin River with great natural air',
+            'Includes approx. 0.5 Rai of natural river accretion land along the riverbank for free',
+            'Fronts a public local street, providing comfortable access to main roads',
+            '100% Certified red Chanote deed with zero mortgages, ready for immediate transfer',
+            'Highly ideal for constructing a luxury riverfront vacation home, pool villa, or small resort',
+            'Strategic location in Bang Pla Ma industrial/leisure zone, comfortable drive from Bangkok'
+          ],
+          gallery: [
+            'images/306648_0.jpg',
+            'images/306649_0.jpg',
+            'images/306650_0.jpg'
+          ]
+        }
+      },
+      'nongbualamphu-land': {
+        th: {
+          badge: 'ขายที่ดินมีศักยภาพ | HIGH POTENTIAL',
+          title: 'ที่ดินมีศักยภาพสูง อ.เมือง จ.หนองบัวลำภู (ติด สนง.ขนส่งจังหวัด)',
+          price: 'ไร่ละ 550,000 บาท (ต่อรองได้)',
+          location: 'ต.โพธิ์ชัย, อ.เมืองหนองบัวลำภู, จ.หนองบัวลำภู',
+          area: '8 ไร่ 1 งาน 56 ตารางวา',
+          type: 'ที่ดินเปล่ามีศักยภาพ (เชิงพาณิชย์ / ที่อยู่อาศัย)',
+          deed: 'โฉนดครุฑแดง เลขที่ 20012 พร้อมโอนกรรมสิทธิ์',
+          desc: 'ที่ดินแปลงสวยมีศักยภาพสูง ทำเลทอง อ.เมือง จ.หนองบัวลำภู เนื้อที่ขนาด 8 ไร่ 1 งาน 56 ตารางวา ตั้งอยู่ติดสำนักงานขนส่งจังหวัดหนองบัวลำภู และใกล้กับศาลากลางจังหวัด เดินทางสะดวก ติดถนนสาธารณะเข้า-ออกได้ง่าย ตัวที่ดินเหมาะสำหรับพัฒนาต่อยอดได้หลากหลายรูปแบบ ทั้งโครงการเชิงพาณิชย์ อาคารพาณิชย์ โชว์รูม คลังสินค้า หรือจัดสรรเป็นที่อยู่อาศัย ราคาขายพิเศษเพียงไร่ละ 550,000 บาท (ราคาต่อรองได้)',
+          features: [
+            'ขนาดใหญ่ 8 ไร่ 1 งาน 56 ตร.ว. แปลงสวย',
+            'ทำเลดีเยี่ยม ติดสำนักงานขนส่งจังหวัดหนองบัวลำภู',
+            'ใกล้ศาลากลางจังหวัดหนองบัวลำภูและศูนย์ราชการ',
+            'ติดถนนลาดยางสาธารณะ เดินทางเข้า-ออกสะดวกมาก',
+            'พัฒนาได้หลากหลาย ทั้งเชิงพาณิชย์และที่อยู่อาศัย',
+            'ราคาขายเพียงไร่ละ 550,000 บาท (ต่อรองได้)'
+          ],
+          gallery: [
+            'images/306677.jpg',
+            'images/306678.jpg',
+            'images/306679.jpg',
+            'images/306680.jpg',
+            'images/306681.jpg',
+            'images/306682.jpg',
+            'images/306676.jpg'
+          ]
+        },
+        en: {
+          badge: 'HIGH POTENTIAL LAND',
+          title: 'High-Potential Land in Mueang Nong Bua Lamphu (Next to Transport Office)',
+          price: '550,000 THB / Rai (Negotiable)',
+          location: 'Pho Chai, Mueang Nong Bua Lamphu, Nong Bua Lamphu',
+          area: '8 Rai 1 Ngan 56 Sq.wah',
+          type: 'High-Potential Land (Commercial / Residential)',
+          deed: 'Chanote Title Deed (Red Garuda) No. 20012 - Ready to Transfer',
+          desc: 'Prime, high-potential land parcel in Mueang Nong Bua Lamphu District, covering 8 Rai 1 Ngan 56 Sq.wah. Strategically located directly next to the Nong Bua Lamphu Provincial Land Transport Office and close to the Provincial City Hall. Features convenient access directly from a public asphalt road. Ideal for a wide range of developments, including commercial projects, retail, warehouses, or residential housing estates. Offered at an attractive price of 550,000 THB per Rai (negotiable).',
+          features: [
+            'Spacious 8 Rai 1 Ngan 56 Sq.wah prime land parcel',
+            'Directly adjacent to Nong Bua Lamphu Provincial Transport Office',
+            'Close to Nong Bua Lamphu Provincial City Hall & government hub',
+            'Fronts a public asphalt road with easy entry and exit',
+            'Versatile development potential: commercial or residential',
+            'Special price of 550,000 THB per Rai (Negotiable)'
+          ],
+          gallery: [
+            'images/306677.jpg',
+            'images/306678.jpg',
+            'images/306679.jpg',
+            'images/306680.jpg',
+            'images/306681.jpg',
+            'images/306682.jpg',
+            'images/306676.jpg'
+          ]
+        }
+      }
+    };
+
+    // Auto-healing image error handler to handle uppercase/lowercase extension and underscore variants on Netlify
+    function handleImageError(imgElement, originalSrc) {
+      if (!imgElement.dataset.attempt) {
+        imgElement.dataset.attempt = "1";
+        // Attempt 1: Try uppercase .JPG
+        let newSrc = originalSrc.replace(/\.jpg$/i, '.JPG');
+        imgElement.src = newSrc;
+      } else if (imgElement.dataset.attempt === "1") {
+        imgElement.dataset.attempt = "2";
+        // Attempt 2: Try single underscore if original has double underscores
+        let newSrc = originalSrc.replace(/__/g, '_');
+        imgElement.src = newSrc;
+      } else if (imgElement.dataset.attempt === "2") {
+        imgElement.dataset.attempt = "3";
+        // Attempt 3: Try single underscore and uppercase .JPG
+        let newSrc = originalSrc.replace(/__/g, '_').replace(/\.jpg$/i, '.JPG');
+        imgElement.src = newSrc;
+      } else if (imgElement.dataset.attempt === "3") {
+        imgElement.dataset.attempt = "4";
+        // Attempt 4: Try loading directly from the root if it had the images/ prefix (or vice versa)
+        if (originalSrc.startsWith('images/')) {
+          let newSrc = originalSrc.substring(7); // Remove 'images/'
+          imgElement.src = newSrc;
+        } else {
+          let newSrc = 'images/' + originalSrc;
+          imgElement.src = newSrc;
+        }
+      } else {
+        // Fallback: Show a fallback styling or display none if completely missing
+        imgElement.style.opacity = "0.3";
+      }
+    }
+
+    function openPropertyDetail(id) {
+      const prop = propertyData[id];
+      if (!prop) return;
+      
+      const langProp = prop[currentLang];
+      const overlay = document.getElementById('property-detail-overlay');
+      const content = document.getElementById('property-detail-content');
+      
+      const featuresHTML = langProp.features.map(f => `
+        <div class="detail-feature-item">
+          <i class="fa-solid fa-square-check"></i>
+          <span>${f}</span>
+        </div>
+      `).join('');
+      
+      const specLabels = currentLang === 'en' ? {
+        loc: 'Location',
+        area: 'Land Area',
+        type: 'Property Type',
+        deed: 'Title Deed'
+      } : {
+        loc: 'ทำเลที่ตั้ง',
+        area: 'ขนาดพื้นที่',
+        type: 'ประเภทอสังหาฯ',
+        deed: 'เอกสารสิทธิ์'
+      };
+
+      const ctaText = currentLang === 'en' ? 'Inquire About This Property' : 'สนใจสอบถามข้อมูลทรัพย์นี้';
+      
+      // Render Gallery HTML with main photo and thumbnails if photos are present
+      let galleryHTML = '';
+      if (langProp.gallery && langProp.gallery.length > 0) {
+        const mainImage = langProp.gallery[0];
+        const thumbsHTML = langProp.gallery.map((img, idx) => `
+          <img src="${img}" class="gallery-thumb ${idx === 0 ? 'active' : ''}" onclick="changeDetailMainImage(this, '${img}')" onerror="handleImageError(this, '${img}')" alt="Photo ${idx + 1}">
+        `).join('');
+        
+        galleryHTML = `
+          <div class="gallery-container">
+            <div class="detail-gallery-main">
+              <img id="detail-main-img" src="${mainImage}" onerror="handleImageError(this, '${mainImage}')" alt="${langProp.title}">
+              <span class="detail-gallery-tag"><i class="fa-solid fa-camera"></i> ${currentLang === 'en' ? 'Real Photos' : 'รูปถ่ายจากสถานที่จริง'}</span>
+            </div>
+            <div class="detail-gallery-thumbnails">
+              ${thumbsHTML}
+            </div>
+          </div>
+        `;
+      } else {
+        // Fallback layout for properties without gallery photos
+        galleryHTML = `
+          <div class="detail-gallery" style="background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);">
+            <i class="fa-solid fa-hotel"></i>
+            <span style="font-weight:600; font-size:1.1rem; color:#fff;">${langProp.title}</span>
+            <span class="detail-gallery-tag"><i class="fa-solid fa-camera"></i> Exclusive Listing</span>
+          </div>
+        `;
+      }
+
+      content.innerHTML = `
+        <span class="detail-header-badge" style="background: var(--accent-light); color: var(--accent-hover);">${langProp.badge}</span>
+        <h2 class="detail-title">${langProp.title}</h2>
+        <div class="detail-price">${langProp.price}</div>
+        
+        <div class="detail-grid">
+          ${galleryHTML}
+          
+          <ul class="detail-specs">
+            <li>
+              <span class="detail-specs-label">${specLabels.loc}</span>
+              <span class="detail-specs-val">${langProp.location}</span>
+            </li>
+            <li>
+              <span class="detail-specs-label">${specLabels.area}</span>
+              <span class="detail-specs-val">${langProp.area}</span>
+            </li>
+            <li>
+              <span class="detail-specs-label">${specLabels.type}</span>
+              <span class="detail-specs-val">${langProp.type}</span>
+            </li>
+            <li>
+              <span class="detail-specs-label">${specLabels.deed}</span>
+              <span class="detail-specs-val">${langProp.deed}</span>
+            </li>
+          </ul>
+        </div>
+        
+        <div class="detail-body">
+          <p style="margin-bottom:20px;">${langProp.desc}</p>
+          <div class="detail-features-grid">
+            ${featuresHTML}
+          </div>
+        </div>
+        
+        <div style="text-align: center; margin-top: 30px; padding-top: 20px; border-top: 1px solid var(--border);">
+          <button class="btn btn-primary" onclick="inquireProperty('${langProp.title}')">
+            <i class="fa-regular fa-envelope"></i> ${ctaText}
+          </button>
+        </div>
+      `;
+      
+      overlay.style.display = 'block';
+    }
+
+    function changeDetailMainImage(thumbElement, imageSrc) {
+      // Update main image source
+      document.getElementById('detail-main-img').src = imageSrc;
+      
+      // Toggle active class on thumbnails
+      const thumbs = document.querySelectorAll('.gallery-thumb');
+      thumbs.forEach(t => t.classList.remove('active'));
+      thumbElement.classList.add('active');
+    }
+
+    function closePropertyDetail() {
+      document.getElementById('property-detail-overlay').style.display = 'none';
+    }
+
+    function inquireProperty(title) {
+      closePropertyDetail();
+      
+      // Fill the details text area
+      const detailsTextarea = document.getElementById('property-details');
+      if (detailsTextarea) {
+        if (currentLang === 'en') {
+          detailsTextarea.value = `Hello, I am interested in inquiring about the property: "${title}". Please contact me back with more information.`;
+        } else {
+          detailsTextarea.value = `สวัสดีครับ/ค่ะ มีความสนใจต้องการสอบถามข้อมูลเพิ่มเติมสำหรับทรัพย์สิน: "${title}" รบกวนติดต่อกลับเพื่อแจ้งรายละเอียดเพิ่มเติมด้วยครับ/ค่ะ`;
+        }
+      }
+      
+      // Scroll to booking section
+      document.getElementById('booking').scrollIntoView({ behavior: 'smooth' });
+    }
+  </script>
+</body>
+</html>

@@ -1057,7 +1057,7 @@
       }
     }
   </style>
-</head>
+<style data-link-removed-style>a[data-link-removed],a[href*="zPythonSafez"]:not([onclick]){pointer-events:none!important;cursor:default!important;opacity:.6}</style></head>
 <body class="lang-th">
 
   <!-- Header & Navigation -->
@@ -1127,27 +1127,28 @@
             <h4 style="font-size: 1.1rem; font-weight: 600; color: #ffffff;" data-en="Secure Brokerage & Legal Gateway" data-th="ช่องทางด้านนายหน้าและกฎหมายที่ปลอดภัย">ช่องทางด้านนายหน้าและกฎหมายที่ปลอดภัย</h4>
           </div>
 
-          <!-- Interactive Micro-app display within hero -->
+          <!-- Interactive Micro-app display within hero: Official Department of Lands Links -->
           <div class="interactive-card">
             <div class="interactive-card-title">
-              <i class="fa-solid fa-shield-halved"></i>
-              <span data-en="Preliminary Risk Check" data-th="ระบบประเมินความเสี่ยงโฉนดเบื้องต้น">ระบบประเมินความเสี่ยงโฉนดเบื้องต้น</span>
+              <i class="fa-solid fa-map-location-dot"></i>
+              <span data-en="Department of Lands Verification Portals" data-th="ตรวจสอบข้อมูลโฉนดและหลักทรัพย์ (กรมที่ดิน)">ตรวจสอบข้อมูลโฉนดและหลักทรัพย์ (กรมที่ดิน)</span>
             </div>
-            <p style="font-size: 0.8rem; color: #94a3b8; margin-bottom: 12px;" data-en="Simulate a transaction safety verification" data-th="ทดลองประเมินสภาพและภาระผูกพันเบื้องต้นเพื่อความปลอดภัย">
-              ทดลองประเมินสภาพและภาระผูกพันเบื้องต้นเพื่อความปลอดภัย
+            <p style="font-size: 0.85rem; color: #94a3b8; margin-bottom: 14px; line-height: 1.5;" data-en="Check plot boundaries & appraised value via LandsMaps, or submit an official property verification request via DOL e-Service." data-th="ตรวจสอบตำแหน่งรูปแปลงและราคาประเมินผ่าน LandsMaps หรือยื่นคำขอตรวจสอบหลักทรัพย์อย่างเป็นทางการผ่านระบบ DOL e-Service ของกรมที่ดิน">
+              ตรวจสอบตำแหน่งรูปแปลงและราคาประเมินผ่าน LandsMaps หรือยื่นคำขอตรวจสอบหลักทรัพย์อย่างเป็นทางการผ่านระบบ DOL e-Service ของกรมที่ดิน
             </p>
-            <div style="display: flex; gap: 8px; margin-bottom: 10px;">
-              <select id="risk-select" class="form-control" style="padding: 8px; font-size: 0.8rem; background: #0f172a; color: #fff; border-color: rgba(255,255,255,0.1);">
-                <option value="clean" data-en="Clean Title Deed (No burdens)" data-th="โฉนดปกติ (ไม่มีภาระผูกพัน)">โฉนดปกติ (ไม่มีภาระผูกพัน)</option>
-                <option value="mortgage" data-en="Under Mortgage (จำนอง)" data-th="ติดจำนอง / สถาบันการเงิน">ติดจำนอง / สถาบันการเงิน</option>
-                <option value="litigation" data-en="Litigation / Legal dispute" data-th="มีข้อพิพาท / โครงการค้างคา">มีข้อพิพาท / โครงการค้างคา</option>
-              </select>
-              <button onclick="runRiskAnalysis()" class="btn btn-primary" style="padding: 8px 16px; font-size: 0.8rem; border-radius: 6px;">
-                <span data-en="Check" data-th="ประเมิน">ประเมิน</span>
-              </button>
+            <div style="display: flex; flex-direction: column; gap: 10px;">
+              <a href="https://landsmaps.dol.go.th/" target="_blank" rel="noopener" class="btn btn-primary" style="width: 100%; padding: 10px 16px; font-size: 0.9rem; border-radius: 8px;">
+                <i class="fa-solid fa-map"></i>
+                <span data-en="Check Parcel Map (LandsMaps)" data-th="ดูรูปแปลงบนแผนที่ (LandsMaps)">ดูรูปแปลงบนแผนที่ (LandsMaps)</span>
+              </a>
+              <a href="https://eservice.dol.go.th/home" target="_blank" rel="noopener" class="btn btn-secondary" style="width: 100%; padding: 10px 16px; font-size: 0.9rem; border-radius: 8px; background: rgba(255,255,255,0.08); border-color: rgba(255,255,255,0.2);">
+                <i class="fa-solid fa-file-shield"></i>
+                <span data-en="Official Property Check (DOL e-Service)" data-th="ขอตรวจสอบหลักทรัพย์ (DOL e-Service)">ขอตรวจสอบหลักทรัพย์ (DOL e-Service)</span>
+              </a>
             </div>
-            <div id="risk-result" style="background: rgba(255,255,255,0.05); padding: 10px; border-radius: 6px; font-size: 0.8rem; border-left: 3px solid var(--accent); display: none;">
-            </div>
+            <p style="font-size: 0.75rem; color: #64748b; margin-top: 10px; margin-bottom: 0;" data-en="*DOL e-Service requires identity verification and official government fees. Need help? Consult our team." data-th="*บริการขอตรวจสอบหลักทรัพย์บน DOL e-Service ต้องยืนยันตัวตนและมีค่าธรรมเนียมราชการ หากต้องการให้ทีมงานช่วยประสานงาน สามารถติดต่อเราได้ทันที">
+              *บริการขอตรวจสอบหลักทรัพย์บน DOL e-Service ต้องยืนยันตัวตนและมีค่าธรรมเนียมราชการ หากต้องการให้ทีมงานช่วยประสานงาน สามารถติดต่อเราได้ทันที
+            </p>
           </div>
         </div>
       </div>
@@ -1580,31 +1581,6 @@
     function updateFormFields() {
       const selectedRadio = document.querySelector('input[name="service_type"]:checked');
       if (!selectedRadio) return; // Safely return since radios are simplified in Section 4 but remain robust
-    }
-
-    // Interactive Demo analysis
-    function runRiskAnalysis() {
-      const riskVal = document.getElementById('risk-select').value;
-      const resultEl = document.getElementById('risk-result');
-      resultEl.style.display = 'block';
-      
-      if (currentLang === 'en') {
-        if (riskVal === 'clean') {
-          resultEl.innerHTML = `<span style="color:var(--success); font-weight:700;"><i class="fa-solid fa-circle-check"></i> Standard Verification:</span> Title deed is verified, clear transfer is probable. Recommended to proceed with standard secure contract reviews.`;
-        } else if (riskVal === 'mortgage') {
-          resultEl.innerHTML = `<span style="color:var(--accent); font-weight:700;"><i class="fa-solid fa-triangle-exclamation"></i> Moderate Risk:</span> Secured with a financial institution. Requires structured escrow coordination and clear debt redemption agreements before transfer.`;
-        } else {
-          resultEl.innerHTML = `<span style="color:#ef4444; font-weight:700;"><i class="fa-solid fa-triangle-exclamation"></i> High Complexity Alert:</span> Active dispute or halted project. Title deed needs formal litigation mapping and joint venture structuring to restart safely.`;
-        }
-      } else {
-        if (riskVal === 'clean') {
-          resultEl.innerHTML = `<span style="color:var(--success); font-weight:700;"><i class="fa-solid fa-circle-check"></i> ผลการประเมินเบื้องต้น:</span> โฉนดไม่มีภาระจำยอมซับซ้อน สามารถดำเนินการทางนิติกรรมและทำสัญญาซื้อขายมาตรฐานด้วยความปลอดภัย`;
-        } else if (riskVal === 'mortgage') {
-          resultEl.innerHTML = `<span style="color:var(--accent); font-weight:700;"><i class="fa-solid fa-triangle-exclamation"></i> จุดที่ต้องระมัดระวัง:</span> สินทรัพย์ติดภาระจำนองกับธนาคาร ต้องทำข้อตกลงการปลอดจำนองพร้อมการจ่ายเงินโอนกรรมสิทธิ์ที่ชัดเจนรัดกุม`;
-        } else {
-          resultEl.innerHTML = `<span style="color:#ef4444; font-weight:700;"><i class="fa-solid fa-triangle-exclamation"></i> คำแนะนำเร่งด่วน:</span> มีประเด็นข้อพิพาทหรือเป็นโครงการค้างคา ต้องประสานงานทีมทนายร่วมเคลียร์หนี้/ปรับโครงสร้างก่อนเจรจาร่วมทุนเพื่อความปลอดภัย`;
-        }
-      }
     }
 
     // Modal Interaction

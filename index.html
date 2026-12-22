@@ -917,6 +917,50 @@
       color: var(--success);
     }
 
+    /* Modal styles */
+    .modal {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.7);
+      backdrop-filter: blur(4px);
+      z-index: 2000;
+      align-items: center;
+      justify-content: center;
+      padding: var(--space-4);
+    }
+
+    .modal-content {
+      background: var(--surface);
+      border-radius: var(--radius-lg);
+      max-width: 500px;
+      width: 100%;
+      padding: var(--space-6);
+      position: relative;
+      box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+      animation: modalSlideUp 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    @keyframes modalSlideUp {
+      from { transform: translateY(20px); opacity: 0; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+
+    .modal-close {
+      position: absolute;
+      top: 20px;
+      right: 20px;
+      background: none;
+      border: none;
+      font-size: 1.25rem;
+      cursor: pointer;
+      color: var(--muted);
+    }
+
+    .modal-close:hover {
+      color: var(--ink);
+    }
+
     /* Footer */
     footer {
       background: #090d16;
@@ -1375,16 +1419,16 @@
   </div>
 
   <!-- Interactive Modal for Feedback -->
-  <div class="modal" id="feedback-modal">
+  <div class="modal" id="feedback-modal" onclick="if (event.target === this) closeModal()">
     <div class="modal-content">
-      <button class="modal-close" onclick="closeModal()"><i class="fa-solid fa-xmark"></i></button>
+      <button type="button" class="modal-close" onclick="closeModal()" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
       <div style="text-align: center; padding: 20px 0;">
         <i class="fa-regular fa-circle-check" style="font-size: 3.5rem; color: var(--success); margin-bottom: 15px; display: block;"></i>
         <h4 id="modal-title" style="font-size: 1.5rem; font-weight: 700; margin-bottom: 10px; color: var(--brand-dark);">ได้รับข้อมูลเรียบร้อยแล้ว</h4>
         <p id="modal-desc" style="color: var(--muted); font-size: 0.95rem; line-height: 1.6; margin-bottom: 20px;">
           เจ้าหน้าที่จะติดต่อกลับหาคุณโดยเร็วที่สุด เพื่อดำเนินการให้คำปรึกษาเบื้องต้นและประสานงานต่อไป
         </p>
-        <button class="btn btn-secondary" onclick="closeModal()">ตกลง</button>
+        <button type="button" class="btn btn-secondary" onclick="closeModal()" data-th="ตกลง" data-en="OK">ตกลง</button>
       </div>
     </div>
   </div>

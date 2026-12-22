@@ -1115,14 +1115,15 @@
         <li><a href="#" class="nav-link active" data-en="Home" data-th="หน้าแรก">หน้าแรก</a></li>
         <li><a href="#services" class="nav-link" data-en="Our Services" data-th="บริการของเรา">บริการของเรา</a></li>
         <li><a href="#why-us" class="nav-link" data-en="Why Us" data-th="ทำไมต้องเลือกเรา">ทำไมต้องเลือกเรา</a></li>
+        <li><a href="#featured-properties" class="nav-link" data-en="Featured Properties" data-th="ทรัพย์เด่น">ทรัพย์เด่น</a></li>
         <li><a href="#booking" class="nav-link" data-en="Contact Us" data-th="ติดต่อเรา">ติดต่อเรา</a></li>
       </ul>
 
       <div class="nav-actions">
         <!-- Multilingual Language Switcher -->
-        <div class="lang-switch" onclick="toggleLanguage(event)">
-          <button class="lang-btn active" id="lang-th-btn">TH</button>
-          <button class="lang-btn" id="lang-en-btn">EN</button>
+        <div class="lang-switch">
+          <button type="button" class="lang-btn active" id="lang-th-btn" onclick="toggleLanguage('th')">TH</button>
+          <button type="button" class="lang-btn" id="lang-en-btn" onclick="toggleLanguage('en')">EN</button>
         </div>
         
         <button class="menu-toggle" onclick="toggleMenu()" aria-label="Toggle Menu">
@@ -1242,20 +1243,20 @@
           </ul>
         </div>
 
-        <!-- Card 3: Redevelopment & Turnaround (TH ONLY) -->
+        <!-- Card 3: Redevelopment & Turnaround (TH Projects) -->
         <div class="service-card">
-          <div class="service-badge-th-only">ภาษาไทยเท่านั้น</div>
+          <div class="service-badge-th-only" data-en="Thailand Projects Only" data-th="ภาษาไทยเท่านั้น">ภาษาไทยเท่านั้น</div>
           <div class="service-icon-wrapper">
             <i class="fa-solid fa-rotate-left"></i>
           </div>
-          <h3>งานฟื้นฟูและวางกลยุทธ์โครงการค้างคา/จัดหาแหล่งทุน</h3>
-          <p>
+          <h3 data-en="Project Turnaround & Capital Advisory" data-th="งานฟื้นฟูและวางกลยุทธ์โครงการค้างคา/จัดหาแหล่งทุน">งานฟื้นฟูและวางกลยุทธ์โครงการค้างคา/จัดหาแหล่งทุน</h3>
+          <p data-en="Specialized advisory for developers, financial institutions, and investors seeking to revitalize stalled real estate projects in Thailand. Scoped to domestic Thai projects; please contact us directly for special coordination." data-th="บริการสำหรับเจ้าของโครงการ สถาบันการเงิน หรือผู้ร่วมทุน ที่ต้องการชุบชีวิตโครงการอสังหาริมทรัพย์ที่หยุดชะงักด้วยเหตุผลต่างๆ เราช่วยวิเคราะห์ปัญหา เจรจาหาทางออก จัดหาแหล่งเงินทุนหรือผู้ร่วมทุนรายใหม่ และประสานงานพัฒนาต่อเปลี่ยนทรัพย์สินมีปัญหาให้กลับมาสร้างมูลค่า">
             บริการสำหรับเจ้าของโครงการ สถาบันการเงิน หรือผู้ร่วมทุน ที่ต้องการชุบชีวิตโครงการอสังหาริมทรัพย์ที่หยุดชะงักด้วยเหตุผลต่างๆ เราช่วยวิเคราะห์ปัญหา เจรจาหาทางออก จัดหาแหล่งเงินทุนหรือผู้ร่วมทุนรายใหม่ และประสานงานพัฒนาต่อเปลี่ยนทรัพย์สินมีปัญหาให้กลับมาสร้างมูลค่า
           </p>
           <ul class="service-features">
-            <li><i class="fa-solid fa-circle-check"></i> <span>วิเคราะห์และเคลียร์ปัญหาอุปสรรคทางกฎหมาย/โครงสร้าง</span></li>
-            <li><i class="fa-solid fa-circle-check"></i> <span>จัดหาแหล่งเงินทุนและประสานงานผู้ร่วมทุนรายใหม่</span></li>
-            <li><i class="fa-solid fa-circle-check"></i> <span>ปรับปรุงรูปแบบและแผนการพัฒนาโครงการให้กลับมาสร้างรายได้</span></li>
+            <li><i class="fa-solid fa-circle-check"></i> <span data-en="Legal & structural bottleneck analysis" data-th="วิเคราะห์และเคลียร์ปัญหาอุปสรรคทางกฎหมาย/โครงสร้าง">วิเคราะห์และเคลียร์ปัญหาอุปสรรคทางกฎหมาย/โครงสร้าง</span></li>
+            <li><i class="fa-solid fa-circle-check"></i> <span data-en="Capital sourcing & joint-venture matching" data-th="จัดหาแหล่งเงินทุนและประสานงานผู้ร่วมทุนรายใหม่">จัดหาแหล่งเงินทุนและประสานงานผู้ร่วมทุนรายใหม่</span></li>
+            <li><i class="fa-solid fa-circle-check"></i> <span data-en="Redevelopment strategy & revenue recovery" data-th="ปรับปรุงรูปแบบและแผนการพัฒนาโครงการให้กลับมาสร้างรายได้">ปรับปรุงรูปแบบและแผนการพัฒนาโครงการให้กลับมาสร้างรายได้</span></li>
           </ul>
         </div>
       </div>
@@ -1268,7 +1269,7 @@
       <div class="why-us-grid">
         <div class="why-us-content">
           <span class="badge" data-en="Why Choose sunanthi" data-th="ทำไมต้องเลือกเรา">ทำไมต้องเลือกเรา</span>
-          <p id="why-desc">"ผมมีความเชี่ยวชาญและประสบการณ์ทางด้านกฎหมายที่เกี่ยวกับอสังหาริมทรพย์ ผมเคยทำโครงการที่อยู่อาศัยมาตั้งแต่ปี1996 เคยติดต่อหน่วยงานราชการที่เกี่ยวข้องกับงานทะเบียน งานโอนกรรมสิทธ์ งานรังวัด ของสำนักงานที่ดิน อีกทั้งผมศึกษามาทางด้านนี้โดยตรง ผมจบการจัดการอสังหาริมทรัพย์ master of real estate ที่ ม.ธรรมศาสตร์  ตั้งแต่ปี2004 จากนั้นก็คลุกคลีกับเรื่องงานก่อสร้างและอสังหาฯเรื่อยมา จนปัจจุบันหันมาเป็นนายหน้าอิสระเต็มตัว"<br><span style="display: inline-block; margin-top: 8px; color: var(--accent); font-weight: 600;">sunan thi</span></p>
+          <p id="why-desc">"ผมมีความเชี่ยวชาญและประสบการณ์ทางด้านกฎหมายที่เกี่ยวกับอสังหาริมทรัพย์ ผมเคยทำโครงการที่อยู่อาศัยมาตั้งแต่ปี 1996 เคยติดต่อหน่วยงานราชการที่เกี่ยวข้องกับงานทะเบียน งานโอนกรรมสิทธิ์ งานรังวัด ของสำนักงานที่ดิน อีกทั้งผมศึกษามาทางด้านนี้โดยตรง ผมจบการจัดการอสังหาริมทรัพย์ Master of Real Estate ที่ ม.ธรรมศาสตร์ ตั้งแต่ปี 2004 จากนั้นก็คลุกคลีกับเรื่องงานก่อสร้างและอสังหาฯ เรื่อยมา จนปัจจุบันหันมาเป็นนายหน้าอิสระเต็มตัว"<br><span style="display: inline-block; margin-top: 8px; color: var(--accent); font-weight: 600;">sunanthi</span></p>
           
           <div class="why-us-features">
             <div class="why-us-item">
@@ -1298,7 +1299,7 @@
         </div>
 
         <!-- Right Side: Interactive Property Listings (ทรัพย์เด่น-ขายด่วน) -->
-        <div class="listings-panel">
+        <div class="listings-panel" id="featured-properties" style="scroll-margin-top: 100px;">
           <div class="panel-header">
             <div class="panel-title">
               <div class="pulse-dot"></div>
@@ -1469,7 +1470,7 @@
 
       <div class="footer-bottom">
         <p>&copy; 2026 sunanthi. All Rights Reserved. *Disclaimer: We offer preliminary consultancy & risk screening; formal attorney litigation involves our partner legal entities.</p>
-        <p>Built with <i class="fa-solid fa-heart" style="color: var(--accent);"></i> for Premium Real Estate</p>
+        <p>Built with Passion for Premium Real Estate</p>
       </div>
     </div>
   </footer>
@@ -1525,7 +1526,7 @@
           <li><i class="fa-solid fa-circle-check"></i> <span>ส่งต่อและร่วมประสานงานกับทีมกฎหมายอาชีพ</span></li>
         `,
         
-        whyDesc: '"ผมมีความเชี่ยวชาญและประสบการณ์ทางด้านกฎหมายที่เกี่ยวกับอสังหาริมทรพย์ ผมเคยทำโครงการที่อยู่อาศัยมาตั้งแต่ปี1996 เคยติดต่อหน่วยงานราชการที่เกี่ยวข้องกับงานทะเบียน งานโอนกรรมสิทธ์ งานรังวัด ของสำนักงานที่ดิน อีกทั้งผมศึกษามาทางด้านนี้โดยตรง ผมจบการจัดการอสังหาริมทรัพย์ master of real estate ที่ ม.ธรรมศาสตร์  ตั้งแต่ปี2004 จากนั้นก็คลุกคลีกับเรื่องงานก่อสร้างและอสังหาฯเรื่อยมา จนปัจจุบันหันมาเป็นนายหน้าอิสระเต็มตัว"<br><span style="display: inline-block; margin-top: 8px; color: var(--accent); font-weight: 600;">sunan thi</span>',
+        whyDesc: '"ผมมีความเชี่ยวชาญและประสบการณ์ทางด้านกฎหมายที่เกี่ยวกับอสังหาริมทรัพย์ ผมเคยทำโครงการที่อยู่อาศัยมาตั้งแต่ปี 1996 เคยติดต่อหน่วยงานราชการที่เกี่ยวข้องกับงานทะเบียน งานโอนกรรมสิทธิ์ งานรังวัด ของสำนักงานที่ดิน อีกทั้งผมศึกษามาทางด้านนี้โดยตรง ผมจบการจัดการอสังหาริมทรัพย์ Master of Real Estate ที่ ม.ธรรมศาสตร์ ตั้งแต่ปี 2004 จากนั้นก็คลุกคลีกับเรื่องงานก่อสร้างและอสังหาฯ เรื่อยมา จนปัจจุบันหันมาเป็นนายหน้าอิสระเต็มตัว"<br><span style="display: inline-block; margin-top: 8px; color: var(--accent); font-weight: 600;">sunanthi</span>',
         
         formTitle: 'ฝากข้อความด่วน',
         formSubtitle: 'กรุณาพิมพ์รายละเอียดสิ่งที่ต้องการปรึกษาพร้อมระบุชื่อและเบอร์โทรติดต่อกลับของคุณในช่องด้านล่างนี้',

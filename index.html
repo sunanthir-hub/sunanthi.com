@@ -1218,11 +1218,11 @@
             </div>
             <div class="listing-content-wrapper">
               <div class="listing-meta">
-                <span data-en="COMING SOON" data-th="รอการอัพเดท">รอการอัพเดท</span>
+                <span data-en="COMING SOON" data-th="รอการอัปเดต">รอการอัปเดต</span>
                 <span data-en="TBA" data-th="รอระบุราคา">รอระบุราคา</span>
               </div>
               <div class="listing-name" data-en="City-Center Land near MRT Yellow Line" data-th="ที่ดินกลางเมืองใกล้รถไฟฟ้าสายสีเหลือง">ที่ดินกลางเมืองใกล้รถไฟฟ้าสายสีเหลือง</div>
-              <div class="listing-desc" data-en="Located in a residential area, over 1 Ngan. Full details coming soon." data-th="อยู่ในแหล่งที่อยู่อาศัย พื้นที่ไม่มาก 1 งานกว่า (รอการอัพเดท)">อยู่ในแหล่งที่อยู่อาศัย พื้นที่ไม่มาก 1 งานกว่า (รอการอัพเดท)</div>
+              <div class="listing-desc" data-en="Located in a residential area, over 1 Ngan. Full details coming soon." data-th="อยู่ในแหล่งที่อยู่อาศัย พื้นที่ไม่มาก 1 งานกว่า (รอการอัปเดต)">อยู่ในแหล่งที่อยู่อาศัย พื้นที่ไม่มาก 1 งานกว่า (รอการอัปเดต)</div>
             </div>
           </div>
         </div>
@@ -1299,7 +1299,7 @@
       <div class="why-us-grid">
         <div class="why-us-content">
           <span class="badge" data-en="Why Choose sunanthi" data-th="ทำไมต้องเลือกเรา">ทำไมต้องเลือกเรา</span>
-          <p id="why-desc">"ผมมีความเชี่ยวชาญและประสบการณ์ทางด้านกฎหมายที่เกี่ยวกับอสังหาริมทรัพย์ ผมเคยทำโครงการที่อยู่อาศัยมาตั้งแต่ปี 1996 เคยติดต่อหน่วยงานราชการที่เกี่ยวข้องกับงานทะเบียน งานโอนกรรมสิทธิ์ งานรังวัด ของสำนักงานที่ดิน อีกทั้งผมศึกษามาทางด้านนี้โดยตรง ผมจบการจัดการอสังหาริมทรัพย์ Master of Real Estate ที่ ม.ธรรมศาสตร์ ตั้งแต่ปี 2004 จากนั้นก็คลุกคลีกับเรื่องงานก่อสร้างและอสังหาฯ เรื่อยมา จนปัจจุบันหันมาเป็นนายหน้าอิสระเต็มตัว"<br><span style="display: inline-block; margin-top: 8px; color: var(--accent); font-weight: 600;">sunan thi</span></p>
+          <p id="why-desc">"ผมมีความเชี่ยวชาญและประสบการณ์ทางด้านกฎหมายที่เกี่ยวกับอสังหาริมทรัพย์ ผมเคยทำโครงการที่อยู่อาศัยมาตั้งแต่ปี 1996 เคยติดต่อหน่วยงานราชการที่เกี่ยวข้องกับงานทะเบียน งานโอนกรรมสิทธิ์ งานรังวัด ของสำนักงานที่ดิน อีกทั้งผมศึกษามาทางด้านนี้โดยตรง ผมจบการจัดการอสังหาริมทรัพย์ Master of Real Estate ที่ ม.ธรรมศาสตร์ ตั้งแต่ปี 2004 จากนั้นก็คลุกคลีกับเรื่องงานก่อสร้างและอสังหาฯ เรื่อยมา จนปัจจุบันหันมาเป็นนายหน้าอิสระเต็มตัว"<br><span style="display: inline-block; margin-top: 8px; color: var(--accent); font-weight: 600;">sunan thiramanasith</span></p>
           
           <div class="why-us-features">
             <div class="why-us-item">
@@ -1468,6 +1468,7 @@
             <li><a href="#home" data-en="Home" data-th="หน้าแรก">หน้าแรก</a></li>
             <li><a href="#services" data-en="Our Services" data-th="บริการของเรา">บริการของเรา</a></li>
             <li><a href="#why-us" data-en="Why Us" data-th="ทำไมต้องเลือกเรา">ทำไมต้องเลือกเรา</a></li>
+            <li><a href="#featured-properties" data-en="Featured Properties" data-th="ทรัพย์เด่น">ทรัพย์เด่น</a></li>
             <li><a href="#booking" data-en="Contact Us" data-th="ติดต่อเรา">ติดต่อเรา</a></li>
           </ul>
         </div>
@@ -1476,9 +1477,9 @@
           <h5 data-en="Contact Us" data-th="ติดต่อเรา">ติดต่อเรา</h5>
           <ul class="contact-info-list">
             <li><i class="fa-solid fa-user"></i> <span>sunanthi</span></li>
-            <li><i class="fa-solid fa-phone"></i> <span>+66 63 036 0999</span></li>
-            <li><i class="fa-brands fa-line"></i> <span>sunan.thiramanasith</span></li>
-            <li><i class="fa-regular fa-envelope"></i> <span>contact@sunanthi.com</span></li>
+            <li onclick="handlePhoneCall()" style="cursor: pointer;" title="Call +66 63 036 0999"><i class="fa-solid fa-phone"></i> <span style="text-decoration: underline; text-underline-offset: 3px;">+66 63 036 0999</span></li>
+            <li onclick="handleLineAdd()" style="cursor: pointer;" title="Add LINE: sunan.thiramanasith"><i class="fa-brands fa-line"></i> <span style="text-decoration: underline; text-underline-offset: 3px;">sunan.thiramanasith</span></li>
+            <li onclick="handleEmailSend()" style="cursor: pointer;" title="Email contact@sunanthi.com"><i class="fa-regular fa-envelope"></i> <span style="text-decoration: underline; text-underline-offset: 3px;">contact@sunanthi.com</span></li>
             <li><i class="fa-solid fa-location-dot"></i> <span data-en="Sriracha, Chonburi" data-th="ศรีราชา ชลบุรี">ศรีราชา ชลบุรี</span></li>
           </ul>
         </div>
@@ -1542,7 +1543,7 @@
           <li><i class="fa-solid fa-circle-check"></i> <span>ส่งต่อและร่วมประสานงานกับทีมกฎหมายอาชีพ</span></li>
         `,
         
-        whyDesc: '"ผมมีความเชี่ยวชาญและประสบการณ์ทางด้านกฎหมายที่เกี่ยวกับอสังหาริมทรัพย์ ผมเคยทำโครงการที่อยู่อาศัยมาตั้งแต่ปี 1996 เคยติดต่อหน่วยงานราชการที่เกี่ยวข้องกับงานทะเบียน งานโอนกรรมสิทธิ์ งานรังวัด ของสำนักงานที่ดิน อีกทั้งผมศึกษามาทางด้านนี้โดยตรง ผมจบการจัดการอสังหาริมทรัพย์ Master of Real Estate ที่ ม.ธรรมศาสตร์ ตั้งแต่ปี 2004 จากนั้นก็คลุกคลีกับเรื่องงานก่อสร้างและอสังหาฯ เรื่อยมา จนปัจจุบันหันมาเป็นนายหน้าอิสระเต็มตัว"<br><span style="display: inline-block; margin-top: 8px; color: var(--accent); font-weight: 600;">sunan thi</span>',
+        whyDesc: '"ผมมีความเชี่ยวชาญและประสบการณ์ทางด้านกฎหมายที่เกี่ยวกับอสังหาริมทรัพย์ ผมเคยทำโครงการที่อยู่อาศัยมาตั้งแต่ปี 1996 เคยติดต่อหน่วยงานราชการที่เกี่ยวข้องกับงานทะเบียน งานโอนกรรมสิทธิ์ งานรังวัด ของสำนักงานที่ดิน อีกทั้งผมศึกษามาทางด้านนี้โดยตรง ผมจบการจัดการอสังหาริมทรัพย์ Master of Real Estate ที่ ม.ธรรมศาสตร์ ตั้งแต่ปี 2004 จากนั้นก็คลุกคลีกับเรื่องงานก่อสร้างและอสังหาฯ เรื่อยมา จนปัจจุบันหันมาเป็นนายหน้าอิสระเต็มตัว"<br><span style="display: inline-block; margin-top: 8px; color: var(--accent); font-weight: 600;">sunan thiramanasith</span>',
         
         formTitle: 'ฝากข้อความด่วน',
         formSubtitle: 'กรุณาพิมพ์รายละเอียดสิ่งที่ต้องการปรึกษาพร้อมระบุชื่อและเบอร์โทรติดต่อกลับของคุณในช่องด้านล่างนี้',
@@ -1825,18 +1826,18 @@
       },
       'property-4': {
         th: {
-          badge: 'รอการอัพเดท | COMING SOON',
+          badge: 'รอการอัปเดต | COMING SOON',
           title: 'ที่ดินกลางเมืองใกล้รถไฟฟ้าสายสีเหลือง อยู่ในแหล่งที่อยู่อาศัย พื้นที่ไม่มาก 1 งานกว่า',
           price: 'รอระบุราคา',
           location: 'กลางเมือง ใกล้รถไฟฟ้าสายสีเหลือง (อยู่ในแหล่งที่อยู่อาศัย)',
           area: '1 งานกว่า',
           type: 'ที่ดินเปล่าในแหล่งที่อยู่อาศัย',
-          deed: 'รอการอัพเดทข้อมูลเอกสารสิทธิ์',
-          desc: 'ที่ดินกลางเมืองทำเลดี ใกล้รถไฟฟ้าสายสีเหลือง อยู่ในแหล่งที่อยู่อาศัย ขนาดพื้นที่ไม่มาก ประมาณ 1 งานกว่า เหมาะสำหรับสร้างบ้านพักอาศัยหรือพัฒนาขนาดเล็ก (อยู่ระหว่างรอการอัพเดทข้อมูลรายละเอียดเพิ่มเติมและรูปภาพ)',
+          deed: 'รอการอัปเดตข้อมูลเอกสารสิทธิ์',
+          desc: 'ที่ดินกลางเมืองทำเลดี ใกล้รถไฟฟ้าสายสีเหลือง อยู่ในแหล่งที่อยู่อาศัย ขนาดพื้นที่ไม่มาก ประมาณ 1 งานกว่า เหมาะสำหรับสร้างบ้านพักอาศัยหรือพัฒนาขนาดเล็ก (อยู่ระหว่างรอการอัปเดตข้อมูลรายละเอียดเพิ่มเติมและรูปภาพ)',
           features: [
             'ที่ดินกลางเมือง ใกล้รถไฟฟ้าสายสีเหลือง',
             'ตั้งอยู่ในแหล่งที่อยู่อาศัย เดินทางสะดวก',
-            'ขนาดพื้นที่ไม่มาก 1 งานกว่า (รอการอัพเดท)'
+            'ขนาดพื้นที่ไม่มาก 1 งานกว่า (รอการอัปเดต)'
           ],
           gallery: []
         },

@@ -2007,6 +2007,12 @@
               <span class="detail-specs-label">${specLabels.deed}</span>
               <span class="detail-specs-val">${langProp.deed}</span>
             </li>
+            ${langProp.mapUrl ? `
+            <li>
+              <span class="detail-specs-label">${currentLang === 'en' ? 'Google Maps' : 'แผนที่'}</span>
+              <span class="detail-specs-val"><a href="${langProp.mapUrl}" target="_blank" rel="noopener" style="color: var(--accent); text-decoration: underline;">${currentLang === 'en' ? 'Open Google Maps' : 'เปิดดูบน Google Maps'} <i class="fa-solid fa-arrow-up-right-from-square" style="font-size: 0.75rem;"></i></a></span>
+            </li>
+            ` : ''}
           </ul>
         </div>
         
@@ -2033,8 +2039,11 @@
     }
 
     function changeDetailMainImage(thumbElement, imageSrc) {
-      // Update main image source
-      document.getElementById('detail-main-img').src = imageSrc;
+      // Update main image source using the resolved thumbnail src if available
+      const mainImg = document.getElementById('detail-main-img');
+      mainImg.dataset.attempt = '';
+      mainImg.style.opacity = '1';
+      mainImg.src = thumbElement.currentSrc || thumbElement.src || imageSrc;
       
       // Toggle active class on thumbnails
       const thumbs = document.querySelectorAll('.gallery-thumb');

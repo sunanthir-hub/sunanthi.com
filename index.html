@@ -1108,7 +1108,7 @@
   <header>
     <div class="nav-container">
       <a href="#" class="logo">
-        <i class="fa-solid fa-building-shield"></i> sunanthi<span></span>
+        <i class="fa-solid fa-building-shield"></i> sunanthi<span>.com</span>
       </a>
       
       <ul class="nav-menu" id="nav-menu">
@@ -1157,43 +1157,73 @@
           </div>
         </div>
 
-        <div class="hero-visual">
-          <div class="hero-visual-header">
-            <div>
-              <span class="visual-dot"></span>
+        <!-- Right Side: Interactive Property Listings (ทรัพย์เด่น-ขายด่วน) -->
+        <div class="listings-panel" id="featured-properties" style="scroll-margin-top: 100px; border: 1px solid rgba(255, 255, 255, 0.1);">
+          <div class="panel-header">
+            <div class="panel-title">
+              <div class="pulse-dot"></div>
+              <span data-en="Featured Properties - Hot Deals" data-th="ทรัพย์เด่น-ขายด่วน">ทรัพย์เด่น-ขายด่วน</span>
             </div>
-            <div style="font-family: var(--font-en); font-size: 11px; color: var(--accent); font-weight: 700;">
-              EXCLUSIVE PLATFORM
-            </div>
-          </div>
-          
-          <div style="margin-bottom: 15px;">
-            <p style="font-size: 0.85rem; color: #94a3b8; margin-bottom: 5px;" data-en="Quick Search Area" data-th="พื้นที่ค้นหาข้อมูลด่วน"></p>
-            <h4 style="font-size: 1.1rem; font-weight: 600; color: #ffffff;" data-en="Secure Brokerage & Legal Gateway" data-th="ช่องทางด้านนายหน้าและกฎหมายที่ปลอดภัย">ช่องทางด้านนายหน้าและกฎหมายที่ปลอดภัย</h4>
           </div>
 
-          <!-- Interactive Micro-app display within hero: Official Department of Lands Links -->
-          <div class="interactive-card">
-            <div class="interactive-card-title">
-              <i class="fa-solid fa-map-location-dot"></i>
-              <span data-en="Department of Lands Verification Portals" data-th="ตรวจสอบข้อมูลโฉนดและหลักทรัพย์ (กรมที่ดิน)">ตรวจสอบข้อมูลโฉนดและหลักทรัพย์ (กรมที่ดิน)</span>
+          <!-- Property #1: Ladda Condo View (Real photo enabled inside images/) -->
+          <div class="listing-item" onclick="openPropertyDetail('ladda-condo')">
+            <div class="listing-image-wrapper">
+              <img src="images/S__51363900_0.jpg" alt="Ladda Condo View" onerror="handleImageError(this, 'images/S__51363900_0.jpg')">
             </div>
-            <p style="font-size: 0.85rem; color: #94a3b8; margin-bottom: 14px; line-height: 1.5;" data-en="Check plot boundaries & appraised value via LandsMaps, or submit an official property verification request via DOL e-Service." data-th="ตรวจสอบตำแหน่งรูปแปลงและราคาประเมินผ่าน LandsMaps หรือยื่นคำขอตรวจสอบหลักทรัพย์อย่างเป็นทางการผ่านระบบ DOL e-Service ของกรมที่ดิน">
-              ตรวจสอบตำแหน่งรูปแปลงและราคาประเมินผ่าน LandsMaps หรือยื่นคำขอตรวจสอบหลักทรัพย์อย่างเป็นทางการผ่านระบบ DOL e-Service ของกรมที่ดิน
-            </p>
-            <div style="display: flex; flex-direction: column; gap: 10px;">
-              <a href="https://landsmaps.dol.go.th/" target="_blank" rel="noopener" class="btn btn-primary" style="width: 100%; padding: 10px 16px; font-size: 0.9rem; border-radius: 8px;">
-                <i class="fa-solid fa-map"></i>
-                <span data-en="Check Parcel Map (LandsMaps)" data-th="ดูรูปแปลงบนแผนที่ (LandsMaps)">ดูรูปแปลงบนแผนที่ (LandsMaps)</span>
-              </a>
-              <a href="https://eservice.dol.go.th/home" target="_blank" rel="noopener" class="btn btn-secondary" style="width: 100%; padding: 10px 16px; font-size: 0.9rem; border-radius: 8px; background: rgba(255,255,255,0.08); border-color: rgba(255,255,255,0.2);">
-                <i class="fa-solid fa-file-shield"></i>
-                <span data-en="Official Property Check (DOL e-Service)" data-th="ขอตรวจสอบหลักทรัพย์ (DOL e-Service)">ขอตรวจสอบหลักทรัพย์ (DOL e-Service)</span>
-              </a>
+            <div class="listing-content-wrapper">
+              <div class="listing-meta">
+                <span data-en="HOT DEAL - SAVE 600K" data-th="ขายด่วน - ประหยัด 6 แสน">ขายด่วน - ประหยัด 6 แสน</span>
+                <span>2.5M THB</span>
+              </div>
+              <div class="listing-name" data-en="Ladda Condo View (Sriracha Center)" data-th="ลัดดาคอนโดวิว (ใจกลางเมืองศรีราชา)">ลัดดาคอนโดวิว (ใจกลางเมืองศรีราชา)</div>
+              <div class="listing-desc" data-en="Spacious 54 sq.m. unit on 15th floor with breathtaking open sea view." data-th="ห้องขนาดใหญ่ 54 ตร.ม. ชั้น 15 วิวทะเลเปิดโล่งจากระเบียง เฟอร์นิเจอร์แต่งครบพร้อมอยู่">ห้องขนาดใหญ่ 54 ตร.ม. ชั้น 15 วิวทะเลเปิดโล่งจากระเบียง เฟอร์นิเจอร์แต่งครบพร้อมอยู่</div>
             </div>
-            <p style="font-size: 0.75rem; color: #64748b; margin-top: 10px; margin-bottom: 0;" data-en="*DOL e-Service requires identity verification and official government fees. Need help? Consult our team." data-th="*บริการขอตรวจสอบหลักทรัพย์บน DOL e-Service ต้องยืนยันตัวตนและมีค่าธรรมเนียมราชการ หากต้องการให้ทีมงานช่วยประสานงาน สามารถติดต่อเราได้ทันที">
-              *บริการขอตรวจสอบหลักทรัพย์บน DOL e-Service ต้องยืนยันตัวตนและมีค่าธรรมเนียมราชการ หากต้องการให้ทีมงานช่วยประสานงาน สามารถติดต่อเราได้ทันที
-            </p>
+          </div>
+
+          <!-- Property #2: Riverfront Land Suphan Buri (Real photos uploaded) -->
+          <div class="listing-item" onclick="openPropertyDetail('suphan-land')">
+            <div class="listing-image-wrapper">
+              <img src="images/306648_0.jpg" alt="Riverfront Land Suphan Buri" onerror="handleImageError(this, 'images/306648_0.jpg')">
+            </div>
+            <div class="listing-content-wrapper">
+              <div class="listing-meta">
+                <span data-en="EXCLUSIVE RIVERFRONT" data-th="ทรัพย์เด่น - ติดแม่น้ำ">ทรัพย์เด่น - ติดแม่น้ำ</span>
+                <span data-en="Special Price" data-th="ราคาพิเศษ">ราคาพิเศษ</span>
+              </div>
+              <div class="listing-name" data-en="Tha Chin Riverfront Land (Suphan Buri)" data-th="ที่ดินติดแม่น้ำท่าจีน (บางปลาม้า สุพรรณบุรี)">ที่ดินติดแม่น้ำท่าจีน (บางปลาม้า สุพรรณบุรี)</div>
+              <div class="listing-desc" data-en="Stunning 1 Rai 97 Sq.w. land with additional 0.5 Rai river accretion." data-th="ที่ดินขนาด 1 ไร่ 97 ตร.ว. มีที่งอกริมน้ำอีกครึ่งไร่ บรรยากาศดี เหมาะทำพูลวิลล่าหรือรีสอร์ท">ที่ดินขนาด 1 ไร่ 97 ตร.ว. มีที่งอกริมน้ำอีกครึ่งไร่ บรรยากาศดี เหมาะทำพูลวิลล่าหรือรีสอร์ท</div>
+            </div>
+          </div>
+
+          <!-- Property #3: High-Potential Land Nong Bua Lamphu (Real photos uploaded) -->
+          <div class="listing-item" onclick="openPropertyDetail('nongbualamphu-land')">
+            <div class="listing-image-wrapper">
+              <img src="images/306677.jpg" alt="Land Nong Bua Lamphu" onerror="handleImageError(this, 'images/306677.jpg')">
+            </div>
+            <div class="listing-content-wrapper">
+              <div class="listing-meta">
+                <span data-en="HIGH POTENTIAL LAND" data-th="ขายที่ดินมีศักยภาพ">ขายที่ดินมีศักยภาพ</span>
+                <span data-en="550K / Rai" data-th="550,000 / ไร่">550,000 / ไร่</span>
+              </div>
+              <div class="listing-name" data-en="Prime Land (Mueang Nong Bua Lamphu)" data-th="ที่ดินมีศักยภาพ อ.เมือง จ.หนองบัวลำภู">ที่ดินมีศักยภาพ อ.เมือง จ.หนองบัวลำภู</div>
+              <div class="listing-desc" data-en="8 Rai 1 Ngan 56 Sq.w. next to Provincial Transport Office, near City Hall. Negotiable." data-th="ขนาด 8 ไร่ 1 งาน 56 ตร.ว. ติด สนง.ขนส่งจังหวัด ใกล้ศาลากลาง พัฒนาได้หลากหลาย ต่อรองได้">ขนาด 8 ไร่ 1 งาน 56 ตร.ว. ติด สนง.ขนส่งจังหวัด ใกล้ศาลากลาง พัฒนาได้หลากหลาย ต่อรองได้</div>
+            </div>
+          </div>
+
+          <!-- Property #4: City-Center Land near MRT Yellow Line (Coming Soon) -->
+          <div class="listing-item" onclick="openPropertyDetail('property-4')" style="margin-bottom: 0;">
+            <div class="listing-image-wrapper">
+              <i class="fa-solid fa-train-subway"></i>
+            </div>
+            <div class="listing-content-wrapper">
+              <div class="listing-meta">
+                <span data-en="COMING SOON" data-th="รอการอัพเดท">รอการอัพเดท</span>
+                <span data-en="TBA" data-th="รอระบุราคา">รอระบุราคา</span>
+              </div>
+              <div class="listing-name" data-en="City-Center Land near MRT Yellow Line" data-th="ที่ดินกลางเมืองใกล้รถไฟฟ้าสายสีเหลือง">ที่ดินกลางเมืองใกล้รถไฟฟ้าสายสีเหลือง</div>
+              <div class="listing-desc" data-en="Located in a residential area, over 1 Ngan. Full details coming soon." data-th="อยู่ในแหล่งที่อยู่อาศัย พื้นที่ไม่มาก 1 งานกว่า (รอการอัพเดท)">อยู่ในแหล่งที่อยู่อาศัย พื้นที่ไม่มาก 1 งานกว่า (รอการอัพเดท)</div>
+            </div>
           </div>
         </div>
       </div>
@@ -1269,7 +1299,7 @@
       <div class="why-us-grid">
         <div class="why-us-content">
           <span class="badge" data-en="Why Choose sunanthi" data-th="ทำไมต้องเลือกเรา">ทำไมต้องเลือกเรา</span>
-          <p id="why-desc">"ผมมีความเชี่ยวชาญและประสบการณ์ทางด้านกฎหมายที่เกี่ยวกับอสังหาริมทรัพย์ ผมเคยทำโครงการที่อยู่อาศัยมาตั้งแต่ปี 1996 เคยติดต่อหน่วยงานราชการที่เกี่ยวข้องกับงานทะเบียน งานโอนกรรมสิทธิ์ งานรังวัด ของสำนักงานที่ดิน อีกทั้งผมศึกษามาทางด้านนี้โดยตรง ผมจบการจัดการอสังหาริมทรัพย์ Master of Real Estate ที่ ม.ธรรมศาสตร์ ตั้งแต่ปี 2004 จากนั้นก็คลุกคลีกับเรื่องงานก่อสร้างและอสังหาฯ เรื่อยมา จนปัจจุบันหันมาเป็นนายหน้าอิสระเต็มตัว"<br><span style="display: inline-block; margin-top: 8px; color: var(--accent); font-weight: 600;">sunanthi</span></p>
+          <p id="why-desc">"ผมมีความเชี่ยวชาญและประสบการณ์ทางด้านกฎหมายที่เกี่ยวกับอสังหาริมทรัพย์ ผมเคยทำโครงการที่อยู่อาศัยมาตั้งแต่ปี 1996 เคยติดต่อหน่วยงานราชการที่เกี่ยวข้องกับงานทะเบียน งานโอนกรรมสิทธิ์ งานรังวัด ของสำนักงานที่ดิน อีกทั้งผมศึกษามาทางด้านนี้โดยตรง ผมจบการจัดการอสังหาริมทรัพย์ Master of Real Estate ที่ ม.ธรรมศาสตร์ ตั้งแต่ปี 2004 จากนั้นก็คลุกคลีกับเรื่องงานก่อสร้างและอสังหาฯ เรื่อยมา จนปัจจุบันหันมาเป็นนายหน้าอิสระเต็มตัว"<br><span style="display: inline-block; margin-top: 8px; color: var(--accent); font-weight: 600;">sunan thi</span></p>
           
           <div class="why-us-features">
             <div class="why-us-item">
@@ -1298,58 +1328,44 @@
           </div>
         </div>
 
-        <!-- Right Side: Interactive Property Listings (ทรัพย์เด่น-ขายด่วน) -->
-        <div class="listings-panel" id="featured-properties" style="scroll-margin-top: 100px;">
-          <div class="panel-header">
-            <div class="panel-title">
-              <div class="pulse-dot"></div>
-              <span data-en="Featured Properties - Hot Deals" data-th="ทรัพย์เด่น-ขายด่วน">ทรัพย์เด่น-ขายด่วน</span>
+        <!-- Right Side: Exclusive Platform / Department of Lands Verification Portals -->
+        <div class="hero-visual">
+          <div class="hero-visual-header">
+            <div>
+              <span class="visual-dot"></span>
+            </div>
+            <div style="font-family: var(--font-en); font-size: 11px; color: var(--accent); font-weight: 700;">
+              EXCLUSIVE PLATFORM
             </div>
           </div>
-
-          <!-- Property #1: Ladda Condo View (Real photo enabled inside images/) -->
-          <div class="listing-item" onclick="openPropertyDetail('ladda-condo')">
-            <div class="listing-image-wrapper">
-              <img src="images/S__51363900_0.jpg" alt="Ladda Condo View" onerror="handleImageError(this, 'images/S__51363900_0.jpg')">
-            </div>
-            <div class="listing-content-wrapper">
-              <div class="listing-meta">
-                <span data-en="HOT DEAL - SAVE 600K" data-th="ขายด่วน - ประหยัด 6 แสน">ขายด่วน - ประหยัด 6 แสน</span>
-                <span>2.5M THB</span>
-              </div>
-              <div class="listing-name" data-en="Ladda Condo View (Sriracha Center)" data-th="ลัดดาคอนโดวิว (ใจกลางเมืองศรีราชา)">ลัดดาคอนโดวิว (ใจกลางเมืองศรีราชา)</div>
-              <div class="listing-desc" data-en="Spacious 54 sq.m. unit on 15th floor with breathtaking open sea view." data-th="ห้องขนาดใหญ่ 54 ตร.ม. ชั้น 15 วิวทะเลเปิดโล่งจากระเบียง เฟอร์นิเจอร์แต่งครบพร้อมอยู่">ห้องขนาดใหญ่ 54 ตร.ม. ชั้น 15 วิวทะเลเปิดโล่งจากระเบียง เฟอร์นิเจอร์แต่งครบพร้อมอยู่</div>
-            </div>
+          
+          <div style="margin-bottom: 15px;">
+            <p style="font-size: 0.85rem; color: #94a3b8; margin-bottom: 5px;" data-en="Quick Search Area" data-th="พื้นที่ค้นหาข้อมูลด่วน"></p>
+            <h4 style="font-size: 1.1rem; font-weight: 600; color: #ffffff;" data-en="Secure Brokerage & Legal Gateway" data-th="ช่องทางด้านนายหน้าและกฎหมายที่ปลอดภัย">ช่องทางด้านนายหน้าและกฎหมายที่ปลอดภัย</h4>
           </div>
 
-          <!-- Property #2: Riverfront Land Suphan Buri (Real photos uploaded) -->
-          <div class="listing-item" onclick="openPropertyDetail('suphan-land')">
-            <div class="listing-image-wrapper">
-              <img src="images/306648_0.jpg" alt="Riverfront Land Suphan Buri" onerror="handleImageError(this, 'images/306648_0.jpg')">
+          <!-- Interactive Micro-app display: Official Department of Lands Links -->
+          <div class="interactive-card">
+            <div class="interactive-card-title">
+              <i class="fa-solid fa-map-location-dot"></i>
+              <span data-en="Department of Lands Verification Portals" data-th="ตรวจสอบข้อมูลโฉนดและหลักทรัพย์ (กรมที่ดิน)">ตรวจสอบข้อมูลโฉนดและหลักทรัพย์ (กรมที่ดิน)</span>
             </div>
-            <div class="listing-content-wrapper">
-              <div class="listing-meta">
-                <span data-en="EXCLUSIVE RIVERFRONT" data-th="ทรัพย์เด่น - ติดแม่น้ำ">ทรัพย์เด่น - ติดแม่น้ำ</span>
-                <span data-en="Special Price" data-th="ราคาพิเศษ">ราคาพิเศษ</span>
-              </div>
-              <div class="listing-name" data-en="Tha Chin Riverfront Land (Suphan Buri)" data-th="ที่ดินติดแม่น้ำท่าจีน (บางปลาม้า สุพรรณบุรี)">ที่ดินติดแม่น้ำท่าจีน (บางปลาม้า สุพรรณบุรี)</div>
-              <div class="listing-desc" data-en="Stunning 1 Rai 97 Sq.w. land with additional 0.5 Rai river accretion." data-th="ที่ดินขนาด 1 ไร่ 97 ตร.ว. มีที่งอกริมน้ำอีกครึ่งไร่ บรรยากาศดี เหมาะทำพูลวิลล่าหรือรีสอร์ท">ที่ดินขนาด 1 ไร่ 97 ตร.ว. มีที่งอกริมน้ำอีกครึ่งไร่ บรรยากาศดี เหมาะทำพูลวิลล่าหรือรีสอร์ท</div>
+            <p style="font-size: 0.85rem; color: #94a3b8; margin-bottom: 14px; line-height: 1.5;" data-en="Check plot boundaries & appraised value via LandsMaps, or submit an official property verification request via DOL e-Service." data-th="ตรวจสอบตำแหน่งรูปแปลงและราคาประเมินผ่าน LandsMaps หรือยื่นคำขอตรวจสอบหลักทรัพย์อย่างเป็นทางการผ่านระบบ DOL e-Service ของกรมที่ดิน">
+              ตรวจสอบตำแหน่งรูปแปลงและราคาประเมินผ่าน LandsMaps หรือยื่นคำขอตรวจสอบหลักทรัพย์อย่างเป็นทางการผ่านระบบ DOL e-Service ของกรมที่ดิน
+            </p>
+            <div style="display: flex; flex-direction: column; gap: 10px;">
+              <a href="https://landsmaps.dol.go.th/" target="_blank" rel="noopener" class="btn btn-primary" style="width: 100%; padding: 10px 16px; font-size: 0.9rem; border-radius: 8px;">
+                <i class="fa-solid fa-map"></i>
+                <span data-en="Check Parcel Map (LandsMaps)" data-th="ดูรูปแปลงบนแผนที่ (LandsMaps)">ดูรูปแปลงบนแผนที่ (LandsMaps)</span>
+              </a>
+              <a href="https://eservice.dol.go.th/home" target="_blank" rel="noopener" class="btn btn-secondary" style="width: 100%; padding: 10px 16px; font-size: 0.9rem; border-radius: 8px; background: rgba(255,255,255,0.08); border-color: rgba(255,255,255,0.2);">
+                <i class="fa-solid fa-file-shield"></i>
+                <span data-en="Official Property Check (DOL e-Service)" data-th="ขอตรวจสอบหลักทรัพย์ (DOL e-Service)">ขอตรวจสอบหลักทรัพย์ (DOL e-Service)</span>
+              </a>
             </div>
-          </div>
-
-          <!-- Property #3: High-Potential Land Nong Bua Lamphu (Real photos uploaded) -->
-          <div class="listing-item" onclick="openPropertyDetail('nongbualamphu-land')">
-            <div class="listing-image-wrapper">
-              <img src="images/306677.jpg" alt="Land Nong Bua Lamphu" onerror="handleImageError(this, 'images/306677.jpg')">
-            </div>
-            <div class="listing-content-wrapper">
-              <div class="listing-meta">
-                <span data-en="HIGH POTENTIAL LAND" data-th="ขายที่ดินมีศักยภาพ">ขายที่ดินมีศักยภาพ</span>
-                <span data-en="550K / Rai" data-th="550,000 / ไร่">550,000 / ไร่</span>
-              </div>
-              <div class="listing-name" data-en="Prime Land (Mueang Nong Bua Lamphu)" data-th="ที่ดินมีศักยภาพ อ.เมือง จ.หนองบัวลำภู">ที่ดินมีศักยภาพ อ.เมือง จ.หนองบัวลำภู</div>
-              <div class="listing-desc" data-en="8 Rai 1 Ngan 56 Sq.w. next to Provincial Transport Office, near City Hall. Negotiable." data-th="ขนาด 8 ไร่ 1 งาน 56 ตร.ว. ติด สนง.ขนส่งจังหวัด ใกล้ศาลากลาง พัฒนาได้หลากหลาย ต่อรองได้">ขนาด 8 ไร่ 1 งาน 56 ตร.ว. ติด สนง.ขนส่งจังหวัด ใกล้ศาลากลาง พัฒนาได้หลากหลาย ต่อรองได้</div>
-            </div>
+            <p style="font-size: 0.75rem; color: #64748b; margin-top: 10px; margin-bottom: 0;" data-en="*DOL e-Service requires identity verification and official government fees. Need help? Consult our team." data-th="*บริการขอตรวจสอบหลักทรัพย์บน DOL e-Service ต้องยืนยันตัวตนและมีค่าธรรมเนียมราชการ หากต้องการให้ทีมงานช่วยประสานงาน สามารถติดต่อเราได้ทันที">
+              *บริการขอตรวจสอบหลักทรัพย์บน DOL e-Service ต้องยืนยันตัวตนและมีค่าธรรมเนียมราชการ หากต้องการให้ทีมงานช่วยประสานงาน สามารถติดต่อเราได้ทันที
+            </p>
           </div>
         </div>
       </div>
@@ -1526,7 +1542,7 @@
           <li><i class="fa-solid fa-circle-check"></i> <span>ส่งต่อและร่วมประสานงานกับทีมกฎหมายอาชีพ</span></li>
         `,
         
-        whyDesc: '"ผมมีความเชี่ยวชาญและประสบการณ์ทางด้านกฎหมายที่เกี่ยวกับอสังหาริมทรัพย์ ผมเคยทำโครงการที่อยู่อาศัยมาตั้งแต่ปี 1996 เคยติดต่อหน่วยงานราชการที่เกี่ยวข้องกับงานทะเบียน งานโอนกรรมสิทธิ์ งานรังวัด ของสำนักงานที่ดิน อีกทั้งผมศึกษามาทางด้านนี้โดยตรง ผมจบการจัดการอสังหาริมทรัพย์ Master of Real Estate ที่ ม.ธรรมศาสตร์ ตั้งแต่ปี 2004 จากนั้นก็คลุกคลีกับเรื่องงานก่อสร้างและอสังหาฯ เรื่อยมา จนปัจจุบันหันมาเป็นนายหน้าอิสระเต็มตัว"<br><span style="display: inline-block; margin-top: 8px; color: var(--accent); font-weight: 600;">sunanthi</span>',
+        whyDesc: '"ผมมีความเชี่ยวชาญและประสบการณ์ทางด้านกฎหมายที่เกี่ยวกับอสังหาริมทรัพย์ ผมเคยทำโครงการที่อยู่อาศัยมาตั้งแต่ปี 1996 เคยติดต่อหน่วยงานราชการที่เกี่ยวข้องกับงานทะเบียน งานโอนกรรมสิทธิ์ งานรังวัด ของสำนักงานที่ดิน อีกทั้งผมศึกษามาทางด้านนี้โดยตรง ผมจบการจัดการอสังหาริมทรัพย์ Master of Real Estate ที่ ม.ธรรมศาสตร์ ตั้งแต่ปี 2004 จากนั้นก็คลุกคลีกับเรื่องงานก่อสร้างและอสังหาฯ เรื่อยมา จนปัจจุบันหันมาเป็นนายหน้าอิสระเต็มตัว"<br><span style="display: inline-block; margin-top: 8px; color: var(--accent); font-weight: 600;">sunan thi</span>',
         
         formTitle: 'ฝากข้อความด่วน',
         formSubtitle: 'กรุณาพิมพ์รายละเอียดสิ่งที่ต้องการปรึกษาพร้อมระบุชื่อและเบอร์โทรติดต่อกลับของคุณในช่องด้านล่างนี้',
@@ -1805,6 +1821,40 @@
             'images/306682.jpg',
             'images/306676.jpg'
           ]
+        }
+      },
+      'property-4': {
+        th: {
+          badge: 'รอการอัพเดท | COMING SOON',
+          title: 'ที่ดินกลางเมืองใกล้รถไฟฟ้าสายสีเหลือง อยู่ในแหล่งที่อยู่อาศัย พื้นที่ไม่มาก 1 งานกว่า',
+          price: 'รอระบุราคา',
+          location: 'กลางเมือง ใกล้รถไฟฟ้าสายสีเหลือง (อยู่ในแหล่งที่อยู่อาศัย)',
+          area: '1 งานกว่า',
+          type: 'ที่ดินเปล่าในแหล่งที่อยู่อาศัย',
+          deed: 'รอการอัพเดทข้อมูลเอกสารสิทธิ์',
+          desc: 'ที่ดินกลางเมืองทำเลดี ใกล้รถไฟฟ้าสายสีเหลือง อยู่ในแหล่งที่อยู่อาศัย ขนาดพื้นที่ไม่มาก ประมาณ 1 งานกว่า เหมาะสำหรับสร้างบ้านพักอาศัยหรือพัฒนาขนาดเล็ก (อยู่ระหว่างรอการอัพเดทข้อมูลรายละเอียดเพิ่มเติมและรูปภาพ)',
+          features: [
+            'ที่ดินกลางเมือง ใกล้รถไฟฟ้าสายสีเหลือง',
+            'ตั้งอยู่ในแหล่งที่อยู่อาศัย เดินทางสะดวก',
+            'ขนาดพื้นที่ไม่มาก 1 งานกว่า (รอการอัพเดท)'
+          ],
+          gallery: []
+        },
+        en: {
+          badge: 'COMING SOON',
+          title: 'City-Center Land near MRT Yellow Line (Residential Area, Over 1 Ngan)',
+          price: 'Price TBA',
+          location: 'City Center, near MRT Yellow Line (Residential Area)',
+          area: 'Over 1 Ngan',
+          type: 'Residential Vacant Land',
+          deed: 'Title Deed Details Pending Update',
+          desc: 'Compact city-center land parcel near the MRT Yellow Line in an established residential neighborhood, over 1 Ngan in size. Ideal for a private residence or boutique development. Full details and photos are coming soon.',
+          features: [
+            'City-center location near MRT Yellow Line',
+            'Located in a residential neighborhood',
+            'Compact size over 1 Ngan (Details coming soon)'
+          ],
+          gallery: []
         }
       }
     };

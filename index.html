@@ -612,6 +612,10 @@
       position: relative;
     }
 
+    .listing-item:last-child {
+      margin-bottom: 0;
+    }
+
     .listing-item::after {
       content: '\f08e'; /* FontAwesome external link icon */
       font-family: 'Font Awesome 6 Free';
@@ -1212,7 +1216,7 @@
           </div>
 
           <!-- Property #4: Bearing Corner Land (1 Ngan 3 Sq.w., Brown Zone Y.8) -->
-          <div class="listing-item" onclick="openPropertyDetail('property-4')" style="margin-bottom: 0;">
+          <div class="listing-item" onclick="openPropertyDetail('property-4')">
             <div class="listing-image-wrapper">
               <img src="images/306897.jpg" alt="Bearing Corner Land" onerror="handleImageError(this, 'images/306897.jpg')">
             </div>
@@ -2077,6 +2081,19 @@
       // Scroll to booking section
       document.getElementById('booking').scrollIntoView({ behavior: 'smooth' });
     }
+
+    // Shuffle featured property listings on each page load
+    function shuffleFeaturedProperties() {
+      const panel = document.getElementById('featured-properties');
+      if (!panel) return;
+      const items = Array.from(panel.querySelectorAll('.listing-item'));
+      for (let i = items.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [items[i], items[j]] = [items[j], items[i]];
+      }
+      items.forEach(item => panel.appendChild(item));
+    }
+    shuffleFeaturedProperties();
   </script>
 </body>
 </html>

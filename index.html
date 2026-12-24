@@ -1551,6 +1551,7 @@
         
         formTitle: 'ฝากข้อความด่วน',
         formSubtitle: 'กรุณาพิมพ์รายละเอียดสิ่งที่ต้องการปรึกษาพร้อมระบุชื่อและเบอร์โทรติดต่อกลับของคุณในช่องด้านล่างนี้',
+        formPlaceholder: 'พิมพ์ข้อความและข้อมูลติดต่อกลับของคุณที่นี่... (เช่น สนใจ ลัดดาคอนโดวิว, กรุณาติดต่อกลับ คุณสมชาย โทร 081-xxx-xxxx)',
         disclaimerText: 'การวิเคราะห์และสัญญาเบื้องต้น เป็นไปเพื่อคัดกรองความปลอดภัยและการจัดการความเสี่ยงเท่านั้น ไม่ใช่นิติกรรมว่าความในศาล',
         submitBtnText: 'ส่งข้อความติดต่อกลับ',
         
@@ -1580,6 +1581,7 @@
         
         formTitle: 'Leave a Message',
         formSubtitle: 'Type your message with your contact details below.',
+        formPlaceholder: 'Type your message and contact details here... (e.g., Interested in Ladda Condo View, please contact John at +66 81-xxx-xxxx)',
         disclaimerText: 'Preliminary advisory & analysis are strictly for risk screening. Active lawsuits or formal litigation will be handled by partner law firms.',
         submitBtnText: 'Send Message',
         
@@ -1625,6 +1627,7 @@
       
       document.getElementById('form-title').textContent = langData.formTitle;
       document.getElementById('form-subtitle').textContent = langData.formSubtitle;
+      document.getElementById('property-details').placeholder = langData.formPlaceholder;
       document.getElementById('disclaimer-text').textContent = langData.disclaimerText;
       document.getElementById('submit-btn-text').textContent = langData.submitBtnText;
       

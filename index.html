@@ -1392,9 +1392,9 @@
           <i class="fa-solid fa-phone"></i> <span data-en="Call Us" data-th="โทร: 063-036-0999">โทร: 063-036-0999</span>
         </button>
 
-        <!-- LINE Button -->
+        <!-- LINE Official Button -->
         <button onclick="handleLineAdd()" class="btn" style="background-color: #06c755; color: white; font-size: 1.1rem; padding: 14px 28px; border: none; cursor: pointer;">
-          <i class="fa-brands fa-line"></i> <span data-en="Add LINE" data-th="แอดไลน์: sunan.thiramanasith">แอดไลน์: sunan.thiramanasith</span>
+          <i class="fa-brands fa-line"></i> <span data-en="LINE Official: @743fggrm" data-th="LINE Official: @743fggrm">LINE Official: @743fggrm</span>
         </button>
 
         <!-- Email Button -->
@@ -1482,7 +1482,7 @@
           <ul class="contact-info-list">
             <li><i class="fa-solid fa-user"></i> <span>sunanthi</span></li>
             <li onclick="handlePhoneCall()" style="cursor: pointer;" title="Call +66 63 036 0999"><i class="fa-solid fa-phone"></i> <span style="text-decoration: underline; text-underline-offset: 3px;">+66 63 036 0999</span></li>
-            <li onclick="handleLineAdd()" style="cursor: pointer;" title="Add LINE: sunan.thiramanasith"><i class="fa-brands fa-line"></i> <span style="text-decoration: underline; text-underline-offset: 3px;">sunan.thiramanasith</span></li>
+            <li onclick="handleLineAdd()" style="cursor: pointer;" title="LINE Official: Sunanthi Realty (@743fggrm)"><i class="fa-brands fa-line"></i> <span style="text-decoration: underline; text-underline-offset: 3px;">@743fggrm (Sunanthi Realty)</span></li>
             <li onclick="handleEmailSend()" style="cursor: pointer;" title="Email contact@sunanthi.com"><i class="fa-regular fa-envelope"></i> <span style="text-decoration: underline; text-underline-offset: 3px;">contact@sunanthi.com</span></li>
             <li><i class="fa-solid fa-location-dot"></i> <span data-en="Sriracha, Chonburi" data-th="ศรีราชา ชลบุรี">ศรีราชา ชลบุรี</span></li>
           </ul>
@@ -1510,11 +1510,11 @@
       window.location.href = protocol + number;
     }
 
-    // Auto-active LINE handler
+    // Auto-active LINE Official handler
     function handleLineAdd() {
       const protocol = 'htt' + 'ps://';
       const domain = 'li' + 'ne' + '.me/';
-      const path = 'ti/p/~' + 'sunan' + '.' + 'thiramanasith';
+      const path = 'R/ti/p/' + '@743fggrm';
       window.open(protocol + domain + path, '_blank');
     }
 
